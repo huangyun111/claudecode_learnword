@@ -4,6 +4,7 @@
 
 | 日期 | 主菜标题 | 阶段 | 标签 |
 |---|---|---|---|
+| 2026-11-29 | 不再给每个动作打分再选最大：Policy Gradient、Actor-Critic、PPO 与 SAC | O3 | reinforcement learning, policy gradient, REINFORCE, baseline, advantage, actor-critic, PPO, clipped objective, SAC, maximum entropy, continuous control |
 | 2026-11-28 | 等一局结束再复盘，还是每走一步就学习：Monte Carlo、TD、Q-learning 与 Exploration | O2 | reinforcement learning, Monte Carlo, temporal-difference learning, bootstrapping, TD error, SARSA, Q-learning, on-policy, off-policy, epsilon-greedy, exploration |
 | 2026-11-27 | 机器人拿到奖励，为什么还需要 Bellman Equation：MDP、Return 与长期决策 | O1 | reinforcement learning, MDP, Markov property, policy, return, value function, Bellman equation, dynamic programming, robot control |
 | 2026-11-26 | 阶段 N 复盘：从“会模仿动作”到可核验的具身策略闭环 | N·复盘 | imitation learning, VLA, action tokenization, generative policy, Diffusion Policy, data mixture, embodiment alignment, closed-loop evaluation, recovery, robot safety |

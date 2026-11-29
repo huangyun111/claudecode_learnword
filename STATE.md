@@ -14,10 +14,12 @@
 ## 当前位置
 
 - 阶段：**O · Reinforcement Learning、规划与长期控制**
-- 下一篇主菜：**O3 Policy Gradient、Actor-Critic、PPO 与 SAC**
+- 下一篇主菜：**O4 Model-based / Offline RL、World-model Planning 与 Safety**
 - 前沿速览节奏：建议每周二 / 周五各一次（最近：2026-11-27，robot world model 的预测—规划—真实闭环证据边界）
 
 ## 已讲清单
+
+- 2026-11-29 · **O3 Policy Gradient、Actor-Critic、PPO 与 SAC** —— 从 trajectory likelihood 与 expected return 出发，用 log-derivative trick 逐步推出无需环境可导的 REINFORCE estimator，再以 reward-to-go 做时序 credit assignment；证明 state-dependent baseline 的期望梯度为零，并把 $Q^\pi-V^\pi$ 解释为相对当前 policy 的 advantage；随后用 TD error / GAE 接出 Actor-Critic 的 variance–critic-bias trade-off，以 importance ratio 与 clipped surrogate 说明 PPO 如何抑制同批 on-policy data 上的过大更新及其非硬 trust-region 边界，再用 replay、twin soft Q、entropy objective 与 continuous action 说明 SAC 的 off-policy 路线；最后把 environment transition budget、critic estimate、closed-loop success、distribution shift、intervention / recovery / harm 分账，防止 reward curve 冒充真实具身能力
 
 - 2026-11-28 · **O2 Monte Carlo、Temporal-Difference、Q-learning 与 Exploration** —— 从 $V^\pi(s)=\mathbb E_\pi[G_t\mid S_t=s]$ 出发，区分 Monte Carlo 用完整 observed return、等 episode 结束且不 bootstrapping，与 TD(0) 用 $R_{t+1}+\gamma V(S_{t+1})$ one-step target online 更新的 bias–variance trade-off；再把 TD error 解释为局部 Bellman inconsistency，说明 fixed point 上成立的是条件期望为零而非每次 sample 为零；随后从 $Q^\pi(s,a)$ 进入 control，对比 SARSA 的 on-policy next action 与 Q-learning 的 off-policy greedy `max` target，并用 $\epsilon$-greedy、coverage、maximization bias、deadly triad、OOD extrapolation 与 safety ledger 约束“学到高 value”的证据范围
 
@@ -121,6 +123,8 @@
 - 2026-10-19 · **阶段 H 复盘：从主张到可核验决定** —— 把 claim 的 $P,T,K,O,\Pi,S$ 契约、constraint–mechanism–prediction 设计链、paired effect / uncertainty / harm decision rule、Results evidence routing、argument graph 与 rebuttal 修复串成一条可审计的论文论证闭环
 
 ## 复习队列（间隔复习：1天 / 3天 / 7天 后各回顾一次要点）
+
+- **O3 Policy Gradient、Actor-Critic、PPO 与 SAC**：能从 trajectory probability 推出 $\mathbb E[\nabla\log\pi\,G]$，证明 state baseline 不改期望梯度，区分 return / $Q$ / $V$ / advantage 与 actor / critic，解释 GAE bias–variance、PPO ratio / clipping 的保守作用和非硬 KL 保证，并用 on-policy transition budget、off-policy replay、entropy / safety、critic bias 与 closed-loop endpoint 检查策略优化主张 → 复习于 2026-11-30 / 12-02 / 12-06
 
 - **O2 Monte Carlo、Temporal-Difference、Q-learning 与 Exploration**：能从 $V^\pi(s)=\mathbb E[G_t\mid S_t=s]$ 写出 MC 与 TD(0) update，解释 bootstrapping / TD error / bias–variance trade-off，区分 SARSA on-policy 与 Q-learning off-policy target，并说明 $\epsilon$-greedy 为什么不自动保证 state-action coverage、OOD `max` 与安全探索为何需要额外证据 → 复习于 2026-11-29 / 12-01 / 12-05
 

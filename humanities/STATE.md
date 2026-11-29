@@ -17,10 +17,12 @@
 ## 当前位置
 
 - 模块：**H15 · 健康、医学与公共卫生**
-- 下一篇主线：**H15-3 慢性病、风险因素与社会决定因素**
+- 下一篇主线：**H15-4 医学证据、卫生系统与资源分配**
 - 节奏：每周 2–3 篇（建议和技术线错开，用零碎时间看）
 
 ## 已讲清单
+
+- 2026-11-29 · **H15-3 慢性病、风险因素与社会决定因素** —— 从两人收到相同“少吃多动”建议却面对不同执行条件的场景出发，把 NCD risk 写成 genetic / physiological / behavioural / environmental / social factors 的长期因果网；区分 association、causal effect、confounding、reverse causation、selection / measurement bias，以及 confounder / mediator / effect modifier 的不同分析角色；再用 baseline risk、relative risk、absolute difference、attributable fraction / PAF 说明 individual risk 与 population burden 不能互相替代，并比较 primary / secondary / tertiary / primordial prevention、high-risk 与 population strategy；最后把收入、教育、劳动、住房、食品 / 空气环境、医疗可及性与疾病后的经济反馈接成社会决定因素链，同时保留个人 agency、结构条件、公平分布与 subgroup outcome 的共同责任
 
 - 2026-11-28 · **H15-2 传染病与流行病学** —— 从“报告病例翻倍是否等于真实感染翻倍”出发，先用 incidence / person-time、prevalence stock–flow 与 attack rate 区分新发生、当前存量和 outbreak 累积风险，再把感染经症状、就医、检测、case definition 与 reporting delay 才进入 surveillance 的 detection funnel 单列为观测过程；随后区分特定 susceptible 初始条件下的 $R_0$ 与现实条件下的 $R_t$，用 renewal equation $I_t=R_t\sum_s I_{t-s}w_s$ 说明 generation interval 怎样改变日历增长速度，并把 contact × transmission probability × infectious duration、heterogeneous cluster、多源 surveillance、epidemic curve、outbreak investigation 与 intervention counterfactual 接成边调查、边控制、边反馈修正的公共卫生闭环
 
@@ -125,6 +127,8 @@
 - 2026-10-19 · **H8 阶段复盘：可纠错的信息生态** —— 把公共领域的 access、agenda 与 frame、注意力市场的 visibility 分配、错误信息的 exposure—sharing—belief—action 链，以及 provenance、核验、friction、申诉和制度学习连成完整回路；健康生态不承诺消灭错误，而是让错误可见、纠正可达、分配权可问责
 
 ## 复习队列（轻量：记住"框架和洞见"，不必背细节）
+
+- **H15-3 慢性病、风险因素与社会决定因素**：能区分 risk factor / cause、association / causation、confounder / mediator / effect modifier，结合 baseline risk 解释 RR 与 absolute difference，用 exposure prevalence 说明 individual risk / PAF / population burden 的差异，比较 primary / secondary / tertiary 与 high-risk / population strategy，并沿 environment / price / time / labor / housing / care access / subgroup outcome 检查“生活方式”与健康公平主张 → 复习于 2026-11-30 / 12-02 / 12-06
 
 - **H15-2 传染病与流行病学**：能区分 incidence / prevalence / attack rate，说明 reported case 是 infection 经 detection funnel 与 delay 的观测，用 $R_0/R_t$ 与 generation interval / renewal equation 解释传播规模和速度，并沿 denominator / date / case definition / surveillance source / intervention mechanism / counterfactual / subgroup 检查一条疫情数字或防控主张 → 复习于 2026-11-29 / 12-01 / 12-05
 
