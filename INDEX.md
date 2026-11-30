@@ -4,6 +4,7 @@
 
 | 日期 | 主菜标题 | 阶段 | 标签 |
 |---|---|---|---|
+| 2026-11-30 | 在想象里拿满分，为什么现实中可能撞墙：Model-based / Offline RL、World-model Planning 与 Safety | O4 | reinforcement learning, model-based RL, dynamics model, world model, model predictive control, offline RL, distribution shift, extrapolation error, pessimism, constrained MDP, safety |
 | 2026-11-29 | 不再给每个动作打分再选最大：Policy Gradient、Actor-Critic、PPO 与 SAC | O3 | reinforcement learning, policy gradient, REINFORCE, baseline, advantage, actor-critic, PPO, clipped objective, SAC, maximum entropy, continuous control |
 | 2026-11-28 | 等一局结束再复盘，还是每走一步就学习：Monte Carlo、TD、Q-learning 与 Exploration | O2 | reinforcement learning, Monte Carlo, temporal-difference learning, bootstrapping, TD error, SARSA, Q-learning, on-policy, off-policy, epsilon-greedy, exploration |
 | 2026-11-27 | 机器人拿到奖励，为什么还需要 Bellman Equation：MDP、Return 与长期决策 | O1 | reinforcement learning, MDP, Markov property, policy, return, value function, Bellman equation, dynamic programming, robot control |

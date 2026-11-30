@@ -14,10 +14,12 @@
 ## 当前位置
 
 - 阶段：**O · Reinforcement Learning、规划与长期控制**
-- 下一篇主菜：**O4 Model-based / Offline RL、World-model Planning 与 Safety**
+- 下一篇主菜：**阶段 O 复盘 · 从 Reward 到可核验长期控制**
 - 前沿速览节奏：建议每周二 / 周五各一次（最近：2026-11-27，robot world model 的预测—规划—真实闭环证据边界）
 
 ## 已讲清单
+
+- 2026-11-30 · **O4 Model-based / Offline RL、World-model Planning 与 Safety** —— 从 learned transition / reward model 的 Gaussian NLL 推出 next-state MSE，再以 finite-horizon planning objective、one-step error recursion $e_{k+1}\le Le_k+\varepsilon$ 与 MPC 说明 imagined rollout、误差累积和反复重规划；区分 latent world model 的 posterior / prior 与 pixel prediction / controllability evidence；随后从固定 behavior dataset 的 occupancy shift 出发，说明 Bellman `max`、OOD action 与 bootstrapping 如何产生 extrapolation error，并比较 policy constraint、uncertainty penalty、pessimistic value 与 conservative Q；最后用 CMDP 把 reward / cost 分账，以 hard constraint、independent monitor、真实 success / intervention / recovery / harm 约束 world-model、offline-RL 与 safety claim
 
 - 2026-11-29 · **O3 Policy Gradient、Actor-Critic、PPO 与 SAC** —— 从 trajectory likelihood 与 expected return 出发，用 log-derivative trick 逐步推出无需环境可导的 REINFORCE estimator，再以 reward-to-go 做时序 credit assignment；证明 state-dependent baseline 的期望梯度为零，并把 $Q^\pi-V^\pi$ 解释为相对当前 policy 的 advantage；随后用 TD error / GAE 接出 Actor-Critic 的 variance–critic-bias trade-off，以 importance ratio 与 clipped surrogate 说明 PPO 如何抑制同批 on-policy data 上的过大更新及其非硬 trust-region 边界，再用 replay、twin soft Q、entropy objective 与 continuous action 说明 SAC 的 off-policy 路线；最后把 environment transition budget、critic estimate、closed-loop success、distribution shift、intervention / recovery / harm 分账，防止 reward curve 冒充真实具身能力
 
@@ -123,6 +125,8 @@
 - 2026-10-19 · **阶段 H 复盘：从主张到可核验决定** —— 把 claim 的 $P,T,K,O,\Pi,S$ 契约、constraint–mechanism–prediction 设计链、paired effect / uncertainty / harm decision rule、Results evidence routing、argument graph 与 rebuttal 修复串成一条可审计的论文论证闭环
 
 ## 复习队列（间隔复习：1天 / 3天 / 7天 后各回顾一次要点）
+
+- **O4 Model-based / Offline RL、World-model Planning 与 Safety**：能从 dynamics likelihood 推出 next-state MSE，解释 rollout error 怎样随 horizon 累积、MPC 为什么只执行第一步，区分 one-step fit / uncertainty calibration / planning / real closed loop；说明 fixed dataset 下 Bellman `max` 如何放大 OOD extrapolation error，并用 behavior constraint、pessimism、CMDP、hard shield 与 violation ledger 检查 world-model / offline-RL / safety 主张 → 复习于 2026-12-01 / 12-03 / 12-07
 
 - **O3 Policy Gradient、Actor-Critic、PPO 与 SAC**：能从 trajectory probability 推出 $\mathbb E[\nabla\log\pi\,G]$，证明 state baseline 不改期望梯度，区分 return / $Q$ / $V$ / advantage 与 actor / critic，解释 GAE bias–variance、PPO ratio / clipping 的保守作用和非硬 KL 保证，并用 on-policy transition budget、off-policy replay、entropy / safety、critic bias 与 closed-loop endpoint 检查策略优化主张 → 复习于 2026-11-30 / 12-02 / 12-06
 

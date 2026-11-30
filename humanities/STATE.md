@@ -17,10 +17,12 @@
 ## 当前位置
 
 - 模块：**H15 · 健康、医学与公共卫生**
-- 下一篇主线：**H15-4 医学证据、卫生系统与资源分配**
+- 下一篇主线：**H15 阶段复盘 · 从身体信号到可纠错健康系统**
 - 节奏：每周 2–3 篇（建议和技术线错开，用零碎时间看）
 
 ## 已讲清单
+
+- 2026-11-30 · **H15-4 医学证据、卫生系统与资源分配** —— 从同一项新药面对患者、医院与公共支付者的不同决策问题出发，用 PICO / follow-up / estimand 界定 evidence claim，区分 RCT randomization / ITT 的 causal strength 与 observational evidence 对长期、rare harm、代表性和 routine delivery 的补充；再把 RR / RRR 翻译为 ARR、NNT / NNH，说明 effect measure 必须绑定 baseline、population、comparator 与时间窗；随后沿 revenue raising、pooling、purchasing、provision、access、quality、outcome 与 financial protection 展开卫生系统交付链，区分 bedside decision、triage 与长期 priority setting，并用 incremental cost / QALY / ICER、opportunity cost、budget impact、equity、HTA 与 UHC 把有限资源的取舍变成公开、可复核、可更新的制度过程
 
 - 2026-11-29 · **H15-3 慢性病、风险因素与社会决定因素** —— 从两人收到相同“少吃多动”建议却面对不同执行条件的场景出发，把 NCD risk 写成 genetic / physiological / behavioural / environmental / social factors 的长期因果网；区分 association、causal effect、confounding、reverse causation、selection / measurement bias，以及 confounder / mediator / effect modifier 的不同分析角色；再用 baseline risk、relative risk、absolute difference、attributable fraction / PAF 说明 individual risk 与 population burden 不能互相替代，并比较 primary / secondary / tertiary / primordial prevention、high-risk 与 population strategy；最后把收入、教育、劳动、住房、食品 / 空气环境、医疗可及性与疾病后的经济反馈接成社会决定因素链，同时保留个人 agency、结构条件、公平分布与 subgroup outcome 的共同责任
 
@@ -127,6 +129,8 @@
 - 2026-10-19 · **H8 阶段复盘：可纠错的信息生态** —— 把公共领域的 access、agenda 与 frame、注意力市场的 visibility 分配、错误信息的 exposure—sharing—belief—action 链，以及 provenance、核验、friction、申诉和制度学习连成完整回路；健康生态不承诺消灭错误，而是让错误可见、纠正可达、分配权可问责
 
 ## 复习队列（轻量：记住"框架和洞见"，不必背细节）
+
+- **H15-4 医学证据、卫生系统与资源分配**：能用 PICO / follow-up / estimand 界定问题，区分 RCT / ITT 与 observational / target-trial evidence，结合 baseline 计算 RR / ARR / NNT / NNH；能沿 financing / pooling / purchasing / provision / access / quality / outcome / financial protection 检查交付，并区分 bedside decision、triage、priority setting 与 UHC，用 ICER / QALY / opportunity cost / budget impact / equity / uncertainty 检查资源分配主张 → 复习于 2026-12-01 / 12-03 / 12-07
 
 - **H15-3 慢性病、风险因素与社会决定因素**：能区分 risk factor / cause、association / causation、confounder / mediator / effect modifier，结合 baseline risk 解释 RR 与 absolute difference，用 exposure prevalence 说明 individual risk / PAF / population burden 的差异，比较 primary / secondary / tertiary 与 high-risk / population strategy，并沿 environment / price / time / labor / housing / care access / subgroup outcome 检查“生活方式”与健康公平主张 → 复习于 2026-11-30 / 12-02 / 12-06
 

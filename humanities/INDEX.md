@@ -4,6 +4,7 @@
 
 | 日期 | 主题标题 | 模块 | 标签 |
 |---|---|---|---|
+| 2026-11-30 | 一种药“有效”，为什么医院仍不能立刻给所有人：医学证据、卫生系统与资源分配 | H15-4 | medical evidence, randomized controlled trial, observational study, absolute benefit, NNT, health system, triage, cost-effectiveness, QALY, ICER, health technology assessment, universal health coverage, equity |
 | 2026-11-29 | 同样一句“少吃多动”，为什么有人做得到、有人做不到：慢性病、风险因素与社会决定因素 | H15-3 | chronic disease, noncommunicable disease, risk factor, association, causation, confounding, mediation, absolute risk, relative risk, prevention, social determinants of health, health equity |
 | 2026-11-28 | 病例曲线往上走，是传播变快了，还是我们看得更清楚了：传染病与流行病学 | H15-2 | infectious disease, epidemiology, incidence, prevalence, attack rate, surveillance, R0, Rt, generation interval, epidemic curve, outbreak investigation, intervention |
 | 2026-11-27 | 体检报告有箭头，为什么还不等于生病：症状、诊断、筛查与医学决策 | H15-1 | health, medicine, symptom, sign, diagnosis, screening, sensitivity, specificity, predictive value, reference standard, overdiagnosis, medical decision |
