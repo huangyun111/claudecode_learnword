@@ -16,11 +16,13 @@
 
 ## 当前位置
 
-- 模块：**H15 · 健康、医学与公共卫生**
-- 下一篇主线：**H15 阶段复盘 · 从身体信号到可纠错健康系统**
+- 模块：**H15 · 健康、医学与公共卫生（已完成主线及复盘）**
+- 下一篇主线：**待路线图扩展**
 - 节奏：每周 2–3 篇（建议和技术线错开，用零碎时间看）
 
 ## 已讲清单
+
+- 2026-12-01 · **H15 阶段复盘：从身体信号到可纠错健康系统** —— 从 wearable 异常提示离健康收益仍隔着 signal / threshold / pre-test probability / confirmatory pathway / intervention / access / feedback 的场景出发，把 symptom / sign / test / diagnosis / prognosis 与自然频数 PPV 接到 incidence / prevalence / reported-case detection funnel、$R_0/R_t$ 与 surveillance；再以 association / causation、confounder / mediator / effect modifier、RR / ARR / NNT、high-risk / population strategy 与 social determinants 连接个体风险和人群 burden，最后把 RCT / observational evidence 经 financing / pooling / purchasing / provision / access / quality / outcome / financial protection、ICER / opportunity cost / equity / UHC 串成个人—人群双回路，以 measurement / classification / decision / intervention / delivery / outcome / revision 分账约束健康主张
 
 - 2026-11-30 · **H15-4 医学证据、卫生系统与资源分配** —— 从同一项新药面对患者、医院与公共支付者的不同决策问题出发，用 PICO / follow-up / estimand 界定 evidence claim，区分 RCT randomization / ITT 的 causal strength 与 observational evidence 对长期、rare harm、代表性和 routine delivery 的补充；再把 RR / RRR 翻译为 ARR、NNT / NNH，说明 effect measure 必须绑定 baseline、population、comparator 与时间窗；随后沿 revenue raising、pooling、purchasing、provision、access、quality、outcome 与 financial protection 展开卫生系统交付链，区分 bedside decision、triage 与长期 priority setting，并用 incremental cost / QALY / ICER、opportunity cost、budget impact、equity、HTA 与 UHC 把有限资源的取舍变成公开、可复核、可更新的制度过程
 
@@ -129,6 +131,8 @@
 - 2026-10-19 · **H8 阶段复盘：可纠错的信息生态** —— 把公共领域的 access、agenda 与 frame、注意力市场的 visibility 分配、错误信息的 exposure—sharing—belief—action 链，以及 provenance、核验、friction、申诉和制度学习连成完整回路；健康生态不承诺消灭错误，而是让错误可见、纠正可达、分配权可问责
 
 ## 复习队列（轻量：记住"框架和洞见"，不必背细节）
+
+- **H15 阶段复盘：从身体信号到可纠错健康系统**：能沿 body / exposure → measurement → classification / diagnosis → individual action / population surveillance → intervention evidence → financing / provision / access → outcome / equity → revision 串起个人—人群双回路，用自然频数、detection funnel、RR / ARR / NNT、causal role、RCT / observational complement、ICER / opportunity cost 与 subgroup ledger 检查“查得更多、药物有效、服务存在”能否真正翻译成健康改善 → 复习于 2026-12-02 / 12-04 / 12-08
 
 - **H15-4 医学证据、卫生系统与资源分配**：能用 PICO / follow-up / estimand 界定问题，区分 RCT / ITT 与 observational / target-trial evidence，结合 baseline 计算 RR / ARR / NNT / NNH；能沿 financing / pooling / purchasing / provision / access / quality / outcome / financial protection 检查交付，并区分 bedside decision、triage、priority setting 与 UHC，用 ICER / QALY / opportunity cost / budget impact / equity / uncertainty 检查资源分配主张 → 复习于 2026-12-01 / 12-03 / 12-07
 

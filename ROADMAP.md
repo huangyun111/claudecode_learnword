@@ -1,7 +1,7 @@
 # 知识路线图（ROADMAP）
 
 主线：**可控密集预测 → 可控生成 → 世界模型 → 研究证据链 → 论文论证与学术表达 → 主动感知闭环 → 空间智能 → 具身策略**。
-已从 **阶段 B（可控生成 / 扩散系统化）** 起步，完成 A–N 主线及阶段复盘；下一阶段待扩展。
+已从 **阶段 B（可控生成 / 扩散系统化）** 起步，完成 A–O 主线及阶段复盘；下一阶段待扩展。
 每天主菜推进一个 ☐ 条目，讲完打勾并在 `STATE.md` 记录。
 
 ---
@@ -120,7 +120,7 @@
 - ☑ **O2 Monte Carlo、Temporal-Difference、Q-learning 与 Exploration**：没有完整 transition model 时，怎样从 rollout sample 学 value，理解 bootstrapping、on-policy / off-policy、$\epsilon$-greedy 与 distribution coverage　（2026-11-28 ✅）
 - ☑ **O3 Policy Gradient、Actor-Critic、PPO 与 SAC**：怎样直接优化 stochastic policy，用 baseline / advantage 降方差，并理解 trust region、entropy 与 continuous control　（2026-11-29 ✅）
 - ☑ **O4 Model-based / Offline RL、World-model Planning 与 Safety**：学习 transition / reward model、imagined rollout、MPC、offline extrapolation error、constrained decision 与 real-world validation　（2026-11-30 ✅）
-- ☐ **阶段 O 复盘 · 从 Reward 到可核验长期控制**：把 MDP、value、exploration、policy optimization、world model、offline data 与 safety evidence 串成长期决策闭环
+- ☑ **阶段 O 复盘 · 从 Reward 到可核验长期控制**：把 MDP、value、exploration、policy optimization、world model、offline data 与 safety evidence 串成长期决策闭环　（2026-12-01 ✅）
 
 ---
 

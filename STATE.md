@@ -13,11 +13,13 @@
 
 ## 当前位置
 
-- 阶段：**O · Reinforcement Learning、规划与长期控制**
-- 下一篇主菜：**阶段 O 复盘 · 从 Reward 到可核验长期控制**
+- 阶段：**O · Reinforcement Learning、规划与长期控制（已完成主线及复盘）**
+- 下一篇主菜：**待路线图扩展**
 - 前沿速览节奏：建议每周二 / 周五各一次（最近：2026-11-27，robot world model 的预测—规划—真实闭环证据边界）
 
 ## 已讲清单
+
+- 2026-12-01 · **阶段 O 复盘：从 Reward 到可核验长期控制** —— 从 MDP 的 state / observation / action / transition / reward / discount / initial-state contract 与 return recursion 出发，重建 Bellman expectation / optimality、MC / TD / Q-learning target、coverage / exploration 与 Policy Gradient 的 trajectory-distribution 视角；再把 Actor-Critic / PPO / SAC 的 estimator 和 update boundary 接到 world-model rollout error、MPC、offline occupancy shift、pessimism 与 CMDP reward / cost 分账，形成 task contract → data occupancy → value / model → policy / planning → physical execution → independent safety ledger → failure repair 的快慢双回路，并用 specification / state / coverage / estimation / optimization / execution / safety 七类最早断点约束长期控制主张
 
 - 2026-11-30 · **O4 Model-based / Offline RL、World-model Planning 与 Safety** —— 从 learned transition / reward model 的 Gaussian NLL 推出 next-state MSE，再以 finite-horizon planning objective、one-step error recursion $e_{k+1}\le Le_k+\varepsilon$ 与 MPC 说明 imagined rollout、误差累积和反复重规划；区分 latent world model 的 posterior / prior 与 pixel prediction / controllability evidence；随后从固定 behavior dataset 的 occupancy shift 出发，说明 Bellman `max`、OOD action 与 bootstrapping 如何产生 extrapolation error，并比较 policy constraint、uncertainty penalty、pessimistic value 与 conservative Q；最后用 CMDP 把 reward / cost 分账，以 hard constraint、independent monitor、真实 success / intervention / recovery / harm 约束 world-model、offline-RL 与 safety claim
 
@@ -125,6 +127,8 @@
 - 2026-10-19 · **阶段 H 复盘：从主张到可核验决定** —— 把 claim 的 $P,T,K,O,\Pi,S$ 契约、constraint–mechanism–prediction 设计链、paired effect / uncertainty / harm decision rule、Results evidence routing、argument graph 与 rebuttal 修复串成一条可审计的论文论证闭环
 
 ## 复习队列（间隔复习：1天 / 3天 / 7天 后各回顾一次要点）
+
+- **阶段 O 复盘：从 Reward 到可核验长期控制**：能画出 task contract / state-observation / occupancy / value-model / policy-planning / physical execution / safety ledger / repair 的双反馈闭环，从 return recursion 串起 Bellman、MC / TD / Q-learning 与 Policy Gradient，区分 on-policy / off-policy / offline、critic / imagined / realized evidence，并用 specification / state / coverage / estimation / optimization / execution / safety 最早断点与 proposal / intervention / harm / recovery 分账检查长期控制主张 → 复习于 2026-12-02 / 12-04 / 12-08
 
 - **O4 Model-based / Offline RL、World-model Planning 与 Safety**：能从 dynamics likelihood 推出 next-state MSE，解释 rollout error 怎样随 horizon 累积、MPC 为什么只执行第一步，区分 one-step fit / uncertainty calibration / planning / real closed loop；说明 fixed dataset 下 Bellman `max` 如何放大 OOD extrapolation error，并用 behavior constraint、pessimism、CMDP、hard shield 与 violation ledger 检查 world-model / offline-RL / safety 主张 → 复习于 2026-12-01 / 12-03 / 12-07
 
