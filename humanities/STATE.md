@@ -16,11 +16,13 @@
 
 ## 当前位置
 
-- 模块：**H15 · 健康、医学与公共卫生（已完成主线及复盘）**
-- 下一篇主线：**待路线图扩展**
+- 模块：**H16 · 生态、环境与气候治理（推进中）**
+- 下一篇主线：**H16-2 气候风险、暴露、脆弱性与适应**
 - 节奏：每周 2–3 篇（建议和技术线错开，用零碎时间看）
 
 ## 已讲清单
+
+- 2026-12-02 · **H16-1 天气、气候、温室效应与因果归因** —— 从一场寒潮能否反驳全球变暖的场景出发，区分 weather sample 与包含 mean / variance / tail / seasonality / spatial pattern 的 climate distribution，并说明 30 年 normal 是带 reference period 的统计尺子；再从球体截面 / 表面积推出平均吸收太阳能，以 effective radiation temperature、greenhouse infrared absorption 和 $\Delta N=\Delta F-\lambda\Delta T$ 分开 forcing / response / feedback，区分 internal variability、太阳 / 火山等 natural driver 与长期能量变化；随后用观测、物理 fingerprint、natural-only / human-plus-natural counterfactual 说明 detection / attribution，再以 event attribution 的 $RR=P_1/P_0$ 和 hazard / exposure / vulnerability / capacity 分账约束单次极端天气与灾害因果主张
 
 - 2026-12-01 · **H15 阶段复盘：从身体信号到可纠错健康系统** —— 从 wearable 异常提示离健康收益仍隔着 signal / threshold / pre-test probability / confirmatory pathway / intervention / access / feedback 的场景出发，把 symptom / sign / test / diagnosis / prognosis 与自然频数 PPV 接到 incidence / prevalence / reported-case detection funnel、$R_0/R_t$ 与 surveillance；再以 association / causation、confounder / mediator / effect modifier、RR / ARR / NNT、high-risk / population strategy 与 social determinants 连接个体风险和人群 burden，最后把 RCT / observational evidence 经 financing / pooling / purchasing / provision / access / quality / outcome / financial protection、ICER / opportunity cost / equity / UHC 串成个人—人群双回路，以 measurement / classification / decision / intervention / delivery / outcome / revision 分账约束健康主张
 
@@ -131,6 +133,8 @@
 - 2026-10-19 · **H8 阶段复盘：可纠错的信息生态** —— 把公共领域的 access、agenda 与 frame、注意力市场的 visibility 分配、错误信息的 exposure—sharing—belief—action 链，以及 provenance、核验、friction、申诉和制度学习连成完整回路；健康生态不承诺消灭错误，而是让错误可见、纠正可达、分配权可问责
 
 ## 复习队列（轻量：记住"框架和洞见"，不必背细节）
+
+- **H16-1 天气、气候、温室效应与因果归因**：能区分 weather sample / climate distribution / normal / trend，沿 incoming solar / albedo / longwave / energy imbalance 解释 greenhouse effect 与 forcing / response / feedback，分开 internal variability / natural driver / anthropogenic fingerprint、detection / attribution / event attribution，并用 $RR=P_1/P_0$ 与 hazard / exposure / vulnerability / capacity 检查寒潮、热浪和灾害因果主张 → 复习于 2026-12-03 / 12-05 / 12-09
 
 - **H15 阶段复盘：从身体信号到可纠错健康系统**：能沿 body / exposure → measurement → classification / diagnosis → individual action / population surveillance → intervention evidence → financing / provision / access → outcome / equity → revision 串起个人—人群双回路，用自然频数、detection funnel、RR / ARR / NNT、causal role、RCT / observational complement、ICER / opportunity cost 与 subgroup ledger 检查“查得更多、药物有效、服务存在”能否真正翻译成健康改善 → 复习于 2026-12-02 / 12-04 / 12-08
 

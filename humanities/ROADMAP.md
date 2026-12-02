@@ -2,7 +2,7 @@
 
 主线：搭一套「**看懂当下世界**」的通识框架 —— 不背年表，抓大转折、理因果链，每个模块都瞄准"解释今天还在发生的事"。
 
-已从 **模块 H2（地缘政治）** 起步，完成 H1–H15 主线及阶段复盘；下一模块待扩展。
+已从 **模块 H2（地缘政治）** 起步，完成 H1–H15 主线及阶段复盘；当前进入 **模块 H16（生态、环境与气候治理）**。
 每篇主线推进一个 ☐ 条目，讲完打勾并在 `STATE.md` 记录。
 
 ---
@@ -138,6 +138,15 @@
 - ☑ **H15-3 慢性病、风险因素与社会决定因素**：从 individual risk 到 population health，区分 association / causation、primary / secondary / tertiary prevention，并理解环境、劳动、收入与照护条件　（2026-11-29 ✅）
 - ☑ **H15-4 医学证据、卫生系统与资源分配**：randomized trial、observational evidence、absolute benefit / harm、access、triage、cost-effectiveness 与 universal coverage 怎样进入公共决策　（2026-11-30 ✅）
 - ☑ **H15 阶段复盘 · 从身体信号到可纠错健康系统**：把测量、诊断、传播、风险、干预、证据、可及性与反馈串成个人—人群健康闭环　（2026-12-01 ✅）
+
+## 模块 H16 · 生态、环境与气候治理
+> 解决：怎样从天气、能量与生态过程走到风险、转型和公平治理，而不把自然波动、物理归因与社会责任混成一句话
+
+- ☑ **H16-1 天气、气候、温室效应与因果归因**：从 weather sample / climate distribution 出发，用 Earth energy budget、forcing / feedback、natural variability、detection / attribution 与 event risk ratio 理解长期变化和单次极端事件　（2026-12-02 ✅）
+- ☐ **H16-2 气候风险、暴露、脆弱性与适应**：hazard、exposure、vulnerability、adaptive capacity、resilience、maladaptation、loss and damage 与不平等
+- ☐ **H16-3 能源转型与减排路径**：carbon budget、存量基础设施、可再生能源、电网、储能、工业与交通、negative emissions 及其 trade-off
+- ☐ **H16-4 全球公地、气候正义与国际治理**：集体行动、历史排放、能力差异、NDC、climate finance、just transition 与可执行承诺
+- ☐ **H16 阶段复盘 · 从地球能量到可纠错气候行动**：把 physical change、risk、adaptation、mitigation、distribution、governance 与 monitoring 串成闭环
 
 ---
 

@@ -4,6 +4,7 @@
 
 | 日期 | 主题标题 | 模块 | 标签 |
 |---|---|---|---|
+| 2026-12-02 | 今天这么冷，为什么世界仍在变暖：天气、气候、温室效应与因果归因 | H16-1 | weather, climate, climate normal, climate distribution, greenhouse effect, Earth energy budget, radiative forcing, climate feedback, natural variability, detection and attribution, event attribution |
 | 2026-12-01 | 一张异常报告怎样走到一项公共决策：从身体信号到可纠错健康系统 | H15·复盘 | health, diagnosis, screening, epidemiology, surveillance, chronic disease, social determinants of health, randomized controlled trial, absolute risk, health system, universal health coverage, equity, feedback |
 | 2026-11-30 | 一种药“有效”，为什么医院仍不能立刻给所有人：医学证据、卫生系统与资源分配 | H15-4 | medical evidence, randomized controlled trial, observational study, absolute benefit, NNT, health system, triage, cost-effectiveness, QALY, ICER, health technology assessment, universal health coverage, equity |
 | 2026-11-29 | 同样一句“少吃多动”，为什么有人做得到、有人做不到：慢性病、风险因素与社会决定因素 | H15-3 | chronic disease, noncommunicable disease, risk factor, association, causation, confounding, mediation, absolute risk, relative risk, prevention, social determinants of health, health equity |

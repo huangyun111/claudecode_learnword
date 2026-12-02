@@ -13,11 +13,13 @@
 
 ## 当前位置
 
-- 阶段：**O · Reinforcement Learning、规划与长期控制（已完成主线及复盘）**
-- 下一篇主菜：**待路线图扩展**
+- 阶段：**P · 层级决策、多智能体与真实系统评估（推进中）**
+- 下一篇主菜：**P2 Multi-Agent RL 与 Markov Game：协作 / 竞争、CTDE 与 credit assignment**
 - 前沿速览节奏：建议每周二 / 周五各一次（最近：2026-11-27，robot world model 的预测—规划—真实闭环证据边界）
 
 ## 已讲清单
+
+- 2026-12-02 · **P1 Hierarchical RL、Options 与时间抽象** —— 从机器人不应每 20 ms 重做整项任务的场景出发，把持续多步的闭环技能写成 option $o=(\mathcal I_o,\pi_o,\beta_o)$，区分 initiation / intra-option policy / termination 与固定 macro；再从 primitive Bellman equation 推出 option 内累计折扣 reward、$\gamma^K$ 的 SMDP Q-learning target 和 continuation / termination 混合的 intra-option backup，并用 Option-Critic 的 option advantage 解释内部策略与终止学习；最后以 option collapse、termination degeneracy、wrong boundary、hierarchical suboptimality、高低层 non-stationarity 与 matched flat baseline 约束“层级更强”的主张，并把 option contract 接到主动偏振采集的物理端点与安全分账
 
 - 2026-12-01 · **阶段 O 复盘：从 Reward 到可核验长期控制** —— 从 MDP 的 state / observation / action / transition / reward / discount / initial-state contract 与 return recursion 出发，重建 Bellman expectation / optimality、MC / TD / Q-learning target、coverage / exploration 与 Policy Gradient 的 trajectory-distribution 视角；再把 Actor-Critic / PPO / SAC 的 estimator 和 update boundary 接到 world-model rollout error、MPC、offline occupancy shift、pessimism 与 CMDP reward / cost 分账，形成 task contract → data occupancy → value / model → policy / planning → physical execution → independent safety ledger → failure repair 的快慢双回路，并用 specification / state / coverage / estimation / optimization / execution / safety 七类最早断点约束长期控制主张
 
@@ -127,6 +129,8 @@
 - 2026-10-19 · **阶段 H 复盘：从主张到可核验决定** —— 把 claim 的 $P,T,K,O,\Pi,S$ 契约、constraint–mechanism–prediction 设计链、paired effect / uncertainty / harm decision rule、Results evidence routing、argument graph 与 rebuttal 修复串成一条可审计的论文论证闭环
 
 ## 复习队列（间隔复习：1天 / 3天 / 7天 后各回顾一次要点）
+
+- **P1 Hierarchical RL、Options 与时间抽象**：能写出 $o=(\mathcal I_o,\pi_o,\beta_o)$ 并解释 call-and-return，推出 $R_t^{(K)}$ 与 $R_t^{(K)}+\gamma^K\max_{o'}Q(s_{t+K},o')$ 的 SMDP target，说明 intra-option continuation / termination backup 与 Option-Critic 的 termination advantage，并用 duration / occupancy / collapse / interrupt / supervision / frozen-option transfer / matched flat baseline 检查层级决策主张 → 复习于 2026-12-03 / 12-05 / 12-09
 
 - **阶段 O 复盘：从 Reward 到可核验长期控制**：能画出 task contract / state-observation / occupancy / value-model / policy-planning / physical execution / safety ledger / repair 的双反馈闭环，从 return recursion 串起 Bellman、MC / TD / Q-learning 与 Policy Gradient，区分 on-policy / off-policy / offline、critic / imagined / realized evidence，并用 specification / state / coverage / estimation / optimization / execution / safety 最早断点与 proposal / intervention / harm / recovery 分账检查长期控制主张 → 复习于 2026-12-02 / 12-04 / 12-08
 

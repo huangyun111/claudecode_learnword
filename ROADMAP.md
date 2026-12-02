@@ -1,7 +1,7 @@
 # 知识路线图（ROADMAP）
 
-主线：**可控密集预测 → 可控生成 → 世界模型 → 研究证据链 → 论文论证与学术表达 → 主动感知闭环 → 空间智能 → 具身策略**。
-已从 **阶段 B（可控生成 / 扩散系统化）** 起步，完成 A–O 主线及阶段复盘；下一阶段待扩展。
+主线：**可控密集预测 → 可控生成 → 世界模型 → 研究证据链 → 论文论证与学术表达 → 主动感知闭环 → 空间智能 → 具身策略 → 多主体真实系统**。
+已从 **阶段 B（可控生成 / 扩散系统化）** 起步，完成 A–O 主线及阶段复盘；当前进入 **阶段 P（层级决策、多智能体与真实系统评估）**。
 每天主菜推进一个 ☐ 条目，讲完打勾并在 `STATE.md` 记录。
 
 ---
@@ -121,6 +121,14 @@
 - ☑ **O3 Policy Gradient、Actor-Critic、PPO 与 SAC**：怎样直接优化 stochastic policy，用 baseline / advantage 降方差，并理解 trust region、entropy 与 continuous control　（2026-11-29 ✅）
 - ☑ **O4 Model-based / Offline RL、World-model Planning 与 Safety**：学习 transition / reward model、imagined rollout、MPC、offline extrapolation error、constrained decision 与 real-world validation　（2026-11-30 ✅）
 - ☑ **阶段 O 复盘 · 从 Reward 到可核验长期控制**：把 MDP、value、exploration、policy optimization、world model、offline data 与 safety evidence 串成长期决策闭环　（2026-12-01 ✅）
+
+## 阶段 P · 层级决策、多智能体与真实系统评估
+
+- ☑ **P1 Hierarchical RL、Options 与时间抽象**：把持续多步的闭环技能写成 initiation set、intra-option policy 与 termination function，从 MDP 推到 SMDP Bellman backup、intra-option learning、Option-Critic，并区分复用、层级次优、option collapse 与真实闭环证据　（2026-12-02 ✅）
+- ☐ **P2 Multi-Agent RL 与 Markov Game**：协作 / 竞争、joint policy、non-stationarity、centralized training with decentralized execution 与 multi-agent credit assignment
+- ☐ **P3 Task and Motion Planning、技能图与长程任务执行**：symbolic task、continuous feasibility、behavior tree、replanning、LLM / VLM planner 与 grounded execution
+- ☐ **P4 Sim-to-Real、系统辨识与机器人评估**：domain randomization、calibration、latency、hardware contract、paired real-world trials、recovery 与 safety ledger
+- ☐ **阶段 P 复盘 · 从抽象决策到可核验多主体真实执行**：把 hierarchy、coordination、task-motion interface、sim-to-real 与 independent system evidence 串成闭环
 
 ---
 
