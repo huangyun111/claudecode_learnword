@@ -143,7 +143,7 @@
 > 解决：怎样从天气、能量与生态过程走到风险、转型和公平治理，而不把自然波动、物理归因与社会责任混成一句话
 
 - ☑ **H16-1 天气、气候、温室效应与因果归因**：从 weather sample / climate distribution 出发，用 Earth energy budget、forcing / feedback、natural variability、detection / attribution 与 event risk ratio 理解长期变化和单次极端事件　（2026-12-02 ✅）
-- ☐ **H16-2 气候风险、暴露、脆弱性与适应**：hazard、exposure、vulnerability、adaptive capacity、resilience、maladaptation、loss and damage 与不平等
+- ☑ **H16-2 气候风险、暴露、脆弱性与适应**：hazard、exposure、vulnerability、adaptive capacity、resilience、maladaptation、loss and damage 与不平等　（2026-12-03 ✅）
 - ☐ **H16-3 能源转型与减排路径**：carbon budget、存量基础设施、可再生能源、电网、储能、工业与交通、negative emissions 及其 trade-off
 - ☐ **H16-4 全球公地、气候正义与国际治理**：集体行动、历史排放、能力差异、NDC、climate finance、just transition 与可执行承诺
 - ☐ **H16 阶段复盘 · 从地球能量到可纠错气候行动**：把 physical change、risk、adaptation、mitigation、distribution、governance 与 monitoring 串成闭环

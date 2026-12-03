@@ -17,10 +17,12 @@
 ## 当前位置
 
 - 模块：**H16 · 生态、环境与气候治理（推进中）**
-- 下一篇主线：**H16-2 气候风险、暴露、脆弱性与适应**
+- 下一篇主线：**H16-3 能源转型与减排路径**
 - 节奏：每周 2–3 篇（建议和技术线错开，用零碎时间看）
 
 ## 已讲清单
+
+- 2026-12-03 · **H16-2 气候风险、暴露、脆弱性与适应** —— 从同样洪水为何在两个社区造成完全不同后果的场景出发，区分 hazard、exposure、vulnerability 与 capacity，强调 risk 是自然过程和动态社会条件的相互作用而非可机械代入的乘法；再沿 direct / compound / cascading / transboundary risk 说明基础设施依赖和灾后反馈怎样改变下一次风险；随后区分 mitigation、adaptation 与 disaster risk reduction，把信息、行为、工程、生态、制度、空间规划和 transformation 接入适应接口，并用 anticipate / absorb / adapt / transform 拆解 resilience；最后以 risk transfer、lock-in、unequal access、ecological damage、false security 识别 maladaptation，连接 adaptation limit、residual risk、Loss and Damage 与不平等，再用目标—baseline—pathway—trade-off—实施—事件检验—更新闭合可纠错治理循环
 
 - 2026-12-02 · **H16-1 天气、气候、温室效应与因果归因** —— 从一场寒潮能否反驳全球变暖的场景出发，区分 weather sample 与包含 mean / variance / tail / seasonality / spatial pattern 的 climate distribution，并说明 30 年 normal 是带 reference period 的统计尺子；再从球体截面 / 表面积推出平均吸收太阳能，以 effective radiation temperature、greenhouse infrared absorption 和 $\Delta N=\Delta F-\lambda\Delta T$ 分开 forcing / response / feedback，区分 internal variability、太阳 / 火山等 natural driver 与长期能量变化；随后用观测、物理 fingerprint、natural-only / human-plus-natural counterfactual 说明 detection / attribution，再以 event attribution 的 $RR=P_1/P_0$ 和 hazard / exposure / vulnerability / capacity 分账约束单次极端天气与灾害因果主张
 
@@ -133,6 +135,8 @@
 - 2026-10-19 · **H8 阶段复盘：可纠错的信息生态** —— 把公共领域的 access、agenda 与 frame、注意力市场的 visibility 分配、错误信息的 exposure—sharing—belief—action 链，以及 provenance、核验、friction、申诉和制度学习连成完整回路；健康生态不承诺消灭错误，而是让错误可见、纠正可达、分配权可问责
 
 ## 复习队列（轻量：记住"框架和洞见"，不必背细节）
+
+- **H16-2 气候风险、暴露、脆弱性与适应**：能区分 hazard / exposure / vulnerability / capacity / impact，沿 direct / compound / cascading / transboundary risk 解释同一事件为何造成不同灾害；能区分 mitigation / adaptation / DRR / resilience / Loss and Damage，用 anticipate / absorb / adapt / transform 检查适应路径，并以 risk transfer / lock-in / unequal access / ecological damage / false security、adaptation limit、residual risk 与 subgroup outcome 识别 maladaptation 和不平等 → 复习于 2026-12-04 / 12-06 / 12-10
 
 - **H16-1 天气、气候、温室效应与因果归因**：能区分 weather sample / climate distribution / normal / trend，沿 incoming solar / albedo / longwave / energy imbalance 解释 greenhouse effect 与 forcing / response / feedback，分开 internal variability / natural driver / anthropogenic fingerprint、detection / attribution / event attribution，并用 $RR=P_1/P_0$ 与 hazard / exposure / vulnerability / capacity 检查寒潮、热浪和灾害因果主张 → 复习于 2026-12-03 / 12-05 / 12-09
 

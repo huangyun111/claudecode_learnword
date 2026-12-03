@@ -14,10 +14,12 @@
 ## 当前位置
 
 - 阶段：**P · 层级决策、多智能体与真实系统评估（推进中）**
-- 下一篇主菜：**P2 Multi-Agent RL 与 Markov Game：协作 / 竞争、CTDE 与 credit assignment**
+- 下一篇主菜：**P3 Task and Motion Planning、技能图与长程任务执行**
 - 前沿速览节奏：建议每周二 / 周五各一次（最近：2026-11-27，robot world model 的预测—规划—真实闭环证据边界）
 
 ## 已讲清单
+
+- 2026-12-03 · **P2 Multi-Agent RL、Markov Game 与 CTDE** —— 从两台机器人必须同时抬箱子的场景出发，把单智能体 MDP 扩展为包含 agent 集合、joint action、各自 reward 与 joint policy 的 Markov Game，并从 return recursion 推出 multi-agent Bellman equation；再把其他 agents 的 policy 边学边变写成单个 agent 视角下漂移的有效 transition，连接 partial observability、history、communication 与 replay staleness；随后用 centralized critic / decentralized actor 解释 CTDE，以固定队友 action 的 counterfactual baseline 推出 individual advantage 及其零期望性质，再用 VDN / QMIX 的单调 factorization 说明 decentralized argmax 的可执行性和 representation limit；最后以 credit、cross-play、population shift、communication dropout、真实 controller 与 safety ledger 约束“学会协作”的主张，并接到主动偏振多机器人采集
 
 - 2026-12-02 · **P1 Hierarchical RL、Options 与时间抽象** —— 从机器人不应每 20 ms 重做整项任务的场景出发，把持续多步的闭环技能写成 option $o=(\mathcal I_o,\pi_o,\beta_o)$，区分 initiation / intra-option policy / termination 与固定 macro；再从 primitive Bellman equation 推出 option 内累计折扣 reward、$\gamma^K$ 的 SMDP Q-learning target 和 continuation / termination 混合的 intra-option backup，并用 Option-Critic 的 option advantage 解释内部策略与终止学习；最后以 option collapse、termination degeneracy、wrong boundary、hierarchical suboptimality、高低层 non-stationarity 与 matched flat baseline 约束“层级更强”的主张，并把 option contract 接到主动偏振采集的物理端点与安全分账
 
@@ -129,6 +131,8 @@
 - 2026-10-19 · **阶段 H 复盘：从主张到可核验决定** —— 把 claim 的 $P,T,K,O,\Pi,S$ 契约、constraint–mechanism–prediction 设计链、paired effect / uncertainty / harm decision rule、Results evidence routing、argument graph 与 rebuttal 修复串成一条可审计的论文论证闭环
 
 ## 复习队列（间隔复习：1天 / 3天 / 7天 后各回顾一次要点）
+
+- **P2 Multi-Agent RL、Markov Game 与 CTDE**：能定义 agent / state / local observation / joint action / individual reward / joint policy 并推出 multi-agent Bellman equation，说明 $\widetilde P_i$ 为什么随其他 policy 更新而 non-stationary；能画出 centralized critic / mixer 与 decentralized actor 的 information boundary，手算固定 $\mathbf a_{-i}$ 的 counterfactual baseline / advantage，解释 QMIX 单调性与 representation limit，并用 cross-play / population / role swap / communication dropout / real-loop / safety ledger 检查协作主张 → 复习于 2026-12-04 / 12-06 / 12-10
 
 - **P1 Hierarchical RL、Options 与时间抽象**：能写出 $o=(\mathcal I_o,\pi_o,\beta_o)$ 并解释 call-and-return，推出 $R_t^{(K)}$ 与 $R_t^{(K)}+\gamma^K\max_{o'}Q(s_{t+K},o')$ 的 SMDP target，说明 intra-option continuation / termination backup 与 Option-Critic 的 termination advantage，并用 duration / occupancy / collapse / interrupt / supervision / frozen-option transfer / matched flat baseline 检查层级决策主张 → 复习于 2026-12-03 / 12-05 / 12-09
 

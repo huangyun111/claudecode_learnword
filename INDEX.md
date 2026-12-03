@@ -4,6 +4,7 @@
 
 | 日期 | 主菜标题 | 阶段 | 标签 |
 |---|---|---|---|
+| 2026-12-03 | 队友一边学习，环境为什么一直在变：Multi-Agent RL、Markov Game 与 CTDE | P2 | multi-agent reinforcement learning, Markov game, joint policy, non-stationarity, partial observability, centralized training decentralized execution, centralized critic, counterfactual credit assignment, value decomposition, QMIX, cross-play |
 | 2026-12-02 | 一个动作为什么可以持续十秒：Hierarchical RL、Options 与时间抽象 | P1 | hierarchical reinforcement learning, temporal abstraction, semi-Markov decision process, options, initiation set, intra-option policy, termination function, SMDP Q-learning, option-critic, credit assignment |
 | 2026-12-01 | 阶段 O 复盘：从 Reward 到可核验的长期控制闭环 | O·复盘 | reinforcement learning, MDP, Bellman equation, temporal-difference, exploration, policy gradient, actor-critic, PPO, SAC, model-based RL, offline RL, constrained MDP, safety evidence |
 | 2026-11-30 | 在想象里拿满分，为什么现实中可能撞墙：Model-based / Offline RL、World-model Planning 与 Safety | O4 | reinforcement learning, model-based RL, dynamics model, world model, model predictive control, offline RL, distribution shift, extrapolation error, pessimism, constrained MDP, safety |
