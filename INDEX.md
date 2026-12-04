@@ -4,6 +4,7 @@
 
 | 日期 | 主菜标题 | 阶段 | 标签 |
 |---|---|---|---|
+| 2026-12-04 | 会列步骤，为什么还不会做事：Task and Motion Planning、技能图与 Grounded Execution | P3 | task and motion planning, symbolic planning, motion planning, continuous feasibility, skill graph, behavior tree, replanning, LLM planner, affordance grounding, long-horizon execution, safety verification |
 | 2026-12-03 | 队友一边学习，环境为什么一直在变：Multi-Agent RL、Markov Game 与 CTDE | P2 | multi-agent reinforcement learning, Markov game, joint policy, non-stationarity, partial observability, centralized training decentralized execution, centralized critic, counterfactual credit assignment, value decomposition, QMIX, cross-play |
 | 2026-12-02 | 一个动作为什么可以持续十秒：Hierarchical RL、Options 与时间抽象 | P1 | hierarchical reinforcement learning, temporal abstraction, semi-Markov decision process, options, initiation set, intra-option policy, termination function, SMDP Q-learning, option-critic, credit assignment |
 | 2026-12-01 | 阶段 O 复盘：从 Reward 到可核验的长期控制闭环 | O·复盘 | reinforcement learning, MDP, Bellman equation, temporal-difference, exploration, policy gradient, actor-critic, PPO, SAC, model-based RL, offline RL, constrained MDP, safety evidence |

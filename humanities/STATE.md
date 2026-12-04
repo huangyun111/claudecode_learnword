@@ -17,10 +17,12 @@
 ## 当前位置
 
 - 模块：**H16 · 生态、环境与气候治理（推进中）**
-- 下一篇主线：**H16-3 能源转型与减排路径**
+- 下一篇主线：**H16-4 全球公地、气候正义与国际治理**
 - 节奏：每周 2–3 篇（建议和技术线错开，用零碎时间看）
 
 ## 已讲清单
+
+- 2026-12-04 · **H16-3 能源转型与减排路径** —— 从“可再生能源装机增加为何不自动等于总排放下降”出发，用 cumulative CO₂ 与 carbon budget 说明同一 net-zero year 下早减排和晚减排仍有不同曲线面积，并区分 gross emissions、residual emissions、CDR 与 net emissions；再用 Kaya Identity 拆开 demand / service、efficiency、electrification 与 carbon intensity，说明低碳电力和终端电气化为何是主轴，同时把 transmission / distribution grid、interconnection、multi-duration storage、demand response 与 system flexibility 放回可靠供电；随后比较工业、航空、航运中的 material efficiency、direct electrification、low-emissions hydrogen、CCS 与 CDR，分析基础设施的 physical / economic / institutional carbon lock-in；最后以 land / water / minerals / biodiversity / worker / household / finance 分账，把 Just Transition 作为路径设计而非事后补偿，并用 cumulative budget、absolute emissions、system replacement、reliability 与 distribution 约束能源转型主张
 
 - 2026-12-03 · **H16-2 气候风险、暴露、脆弱性与适应** —— 从同样洪水为何在两个社区造成完全不同后果的场景出发，区分 hazard、exposure、vulnerability 与 capacity，强调 risk 是自然过程和动态社会条件的相互作用而非可机械代入的乘法；再沿 direct / compound / cascading / transboundary risk 说明基础设施依赖和灾后反馈怎样改变下一次风险；随后区分 mitigation、adaptation 与 disaster risk reduction，把信息、行为、工程、生态、制度、空间规划和 transformation 接入适应接口，并用 anticipate / absorb / adapt / transform 拆解 resilience；最后以 risk transfer、lock-in、unequal access、ecological damage、false security 识别 maladaptation，连接 adaptation limit、residual risk、Loss and Damage 与不平等，再用目标—baseline—pathway—trade-off—实施—事件检验—更新闭合可纠错治理循环
 
@@ -135,6 +137,8 @@
 - 2026-10-19 · **H8 阶段复盘：可纠错的信息生态** —— 把公共领域的 access、agenda 与 frame、注意力市场的 visibility 分配、错误信息的 exposure—sharing—belief—action 链，以及 provenance、核验、friction、申诉和制度学习连成完整回路；健康生态不承诺消灭错误，而是让错误可见、纠正可达、分配权可问责
 
 ## 复习队列（轻量：记住"框架和洞见"，不必背细节）
+
+- **H16-3 能源转型与减排路径**：能用累计排放曲线解释为什么同一 net-zero year 不等于同一 carbon budget，区分 gross / residual / removal / net emissions；能沿 demand / efficiency / low-carbon power / electrification / grid-flexibility / hard-to-abate / CDR 画出减排路径，区分 capacity / generation / absolute fossil decline，并用 infrastructure lock-in、system reliability、land / mineral / worker / household / finance trade-off 检查能源转型与 Just Transition 主张 → 复习于 2026-12-05 / 12-07 / 12-11
 
 - **H16-2 气候风险、暴露、脆弱性与适应**：能区分 hazard / exposure / vulnerability / capacity / impact，沿 direct / compound / cascading / transboundary risk 解释同一事件为何造成不同灾害；能区分 mitigation / adaptation / DRR / resilience / Loss and Damage，用 anticipate / absorb / adapt / transform 检查适应路径，并以 risk transfer / lock-in / unequal access / ecological damage / false security、adaptation limit、residual risk 与 subgroup outcome 识别 maladaptation 和不平等 → 复习于 2026-12-04 / 12-06 / 12-10
 

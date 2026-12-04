@@ -14,10 +14,12 @@
 ## 当前位置
 
 - 阶段：**P · 层级决策、多智能体与真实系统评估（推进中）**
-- 下一篇主菜：**P3 Task and Motion Planning、技能图与长程任务执行**
+- 下一篇主菜：**P4 Sim-to-Real、系统辨识与机器人评估**
 - 前沿速览节奏：建议每周二 / 周五各一次（最近：2026-11-27，robot world model 的预测—规划—真实闭环证据边界）
 
 ## 已讲清单
+
+- 2026-12-04 · **P3 Task and Motion Planning、技能图与长程任务执行** —— 从“计划步骤正确但身体做不到”的场景出发，用 precondition / add / delete effects 定义 symbolic action 与 state transition，再把 robot configuration、free configuration space、continuous path、IK / collision / contact constraints 接入 physical feasibility；随后把 TAMP 写成 joint discrete action / continuous parameter / trajectory optimization，比较 task-first、interleaved 与 lazy refinement，并用 input / precondition / outcome / effect / cost 建立包含 failure / timeout / safety-stop 边的 skill graph；再区分 Behavior Tree 的 Sequence / Fallback reactive execution、controller local recovery 与 task-level replanning，以 language score、affordance score 和 cost 说明 LLM / VLM proposal 必须经过封闭 skill API、symbolic / geometric verifier、effect verification 与 safety monitor；最后用 grounding / geometry / skill / execution / long-horizon / generalization / safety 分层证据约束“会做长程任务”的主张，并连接主动偏振采集闭环
 
 - 2026-12-03 · **P2 Multi-Agent RL、Markov Game 与 CTDE** —— 从两台机器人必须同时抬箱子的场景出发，把单智能体 MDP 扩展为包含 agent 集合、joint action、各自 reward 与 joint policy 的 Markov Game，并从 return recursion 推出 multi-agent Bellman equation；再把其他 agents 的 policy 边学边变写成单个 agent 视角下漂移的有效 transition，连接 partial observability、history、communication 与 replay staleness；随后用 centralized critic / decentralized actor 解释 CTDE，以固定队友 action 的 counterfactual baseline 推出 individual advantage 及其零期望性质，再用 VDN / QMIX 的单调 factorization 说明 decentralized argmax 的可执行性和 representation limit；最后以 credit、cross-play、population shift、communication dropout、真实 controller 与 safety ledger 约束“学会协作”的主张，并接到主动偏振多机器人采集
 
@@ -131,6 +133,8 @@
 - 2026-10-19 · **阶段 H 复盘：从主张到可核验决定** —— 把 claim 的 $P,T,K,O,\Pi,S$ 契约、constraint–mechanism–prediction 设计链、paired effect / uncertainty / harm decision rule、Results evidence routing、argument graph 与 rebuttal 修复串成一条可审计的论文论证闭环
 
 ## 复习队列（间隔复习：1天 / 3天 / 7天 后各回顾一次要点）
+
+- **P3 Task and Motion Planning、技能图与长程任务执行**：能写出 symbolic action 的 precondition / add / delete effects 和 state transition，区分 task applicability 与 IK / collision / grasp / trajectory feasibility；能画出 task search → motion refinement → skill execution → effect verification → local recovery / global replan，解释 skill contract、Behavior Tree 的 Sequence / Fallback 与 LLM language score × affordance grounding 的边界，并用 grounding / geometry / control / verification / recovery / safety failure taxonomy 检查长程执行主张 → 复习于 2026-12-05 / 12-07 / 12-11
 
 - **P2 Multi-Agent RL、Markov Game 与 CTDE**：能定义 agent / state / local observation / joint action / individual reward / joint policy 并推出 multi-agent Bellman equation，说明 $\widetilde P_i$ 为什么随其他 policy 更新而 non-stationary；能画出 centralized critic / mixer 与 decentralized actor 的 information boundary，手算固定 $\mathbf a_{-i}$ 的 counterfactual baseline / advantage，解释 QMIX 单调性与 representation limit，并用 cross-play / population / role swap / communication dropout / real-loop / safety ledger 检查协作主张 → 复习于 2026-12-04 / 12-06 / 12-10
 
