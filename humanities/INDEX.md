@@ -4,6 +4,7 @@
 
 | 日期 | 主题标题 | 模块 | 标签 |
 |---|---|---|---|
+| 2026-12-05 | 大气没有国界，责任为什么不能只按今天平均分：全球公地、气候正义与国际治理 | H16-4 | global commons, collective action, historical emissions, climate justice, CBDR-RC, Paris Agreement, NDC, climate finance, enhanced transparency framework, global stocktake, Article 6, just transition |
 | 2026-12-04 | 装上风机和光伏，为什么还不等于完成能源转型：碳预算、减排路径与系统重构 | H16-3 | carbon budget, net zero, gross emissions, residual emissions, carbon dioxide removal, renewable energy, electrification, grid, storage, demand response, hydrogen, CCS, carbon lock-in, just transition |
 | 2026-12-03 | 同样一场洪水，为什么有人能撤离、有人失去一切：气候风险、脆弱性与适应 | H16-2 | climate risk, hazard, exposure, vulnerability, adaptive capacity, resilience, compound risk, cascading risk, adaptation, maladaptation, adaptation limit, residual risk, loss and damage, climate justice |
 | 2026-12-02 | 今天这么冷，为什么世界仍在变暖：天气、气候、温室效应与因果归因 | H16-1 | weather, climate, climate normal, climate distribution, greenhouse effect, Earth energy budget, radiative forcing, climate feedback, natural variability, detection and attribution, event attribution |

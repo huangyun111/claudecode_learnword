@@ -14,10 +14,12 @@
 ## 当前位置
 
 - 阶段：**P · 层级决策、多智能体与真实系统评估（推进中）**
-- 下一篇主菜：**P4 Sim-to-Real、系统辨识与机器人评估**
+- 下一篇主菜：**阶段 P 复盘 · 从抽象决策到可核验多主体真实执行**
 - 前沿速览节奏：建议每周二 / 周五各一次（最近：2026-11-27，robot world model 的预测—规划—真实闭环证据边界）
 
 ## 已讲清单
+
+- 2026-12-05 · **P4 Sim-to-Real、系统辨识与机器人评估** —— 从仿真成功、真机因 observation / dynamics / actuation / timing / task contract 错位而失败的场景出发，把 reality gap 写成真实 transition 与 simulator family 的差异；再由一维质量—摩擦模型完整推出 system identification 的 least-squares normal equation，说明 excitation、identifiability、point estimate、parameter uncertainty 与 model discrepancy 的边界；随后把 domain randomization 写成跨参数分布的期望 return，并用 support coverage、conservatism 与 tail risk 解释随机化不应越宽越好；再以 $\Delta x\approx v\tau$ 连接 sensor / inference / network / queue / actuator latency，建立 coordinate / unit / timing / action / hardware / reset / safety contract；最后用冻结硬件与介入规则的配对真机试验，把 success、recovery、unsafe proposal、shield / human intervention、executed violation 与 harm 分账，约束 sim-to-real 与机器人安全主张
 
 - 2026-12-04 · **P3 Task and Motion Planning、技能图与长程任务执行** —— 从“计划步骤正确但身体做不到”的场景出发，用 precondition / add / delete effects 定义 symbolic action 与 state transition，再把 robot configuration、free configuration space、continuous path、IK / collision / contact constraints 接入 physical feasibility；随后把 TAMP 写成 joint discrete action / continuous parameter / trajectory optimization，比较 task-first、interleaved 与 lazy refinement，并用 input / precondition / outcome / effect / cost 建立包含 failure / timeout / safety-stop 边的 skill graph；再区分 Behavior Tree 的 Sequence / Fallback reactive execution、controller local recovery 与 task-level replanning，以 language score、affordance score 和 cost 说明 LLM / VLM proposal 必须经过封闭 skill API、symbolic / geometric verifier、effect verification 与 safety monitor；最后用 grounding / geometry / skill / execution / long-horizon / generalization / safety 分层证据约束“会做长程任务”的主张，并连接主动偏振采集闭环
 
@@ -133,6 +135,8 @@
 - 2026-10-19 · **阶段 H 复盘：从主张到可核验决定** —— 把 claim 的 $P,T,K,O,\Pi,S$ 契约、constraint–mechanism–prediction 设计链、paired effect / uncertainty / harm decision rule、Results evidence routing、argument graph 与 rebuttal 修复串成一条可审计的论文论证闭环
 
 ## 复习队列（间隔复习：1天 / 3天 / 7天 后各回顾一次要点）
+
+- **P4 Sim-to-Real、系统辨识与机器人评估**：能从 observation / dynamics / actuation / timing / task contract 拆解 reality gap，推出线性 system identification 的 least-squares normal equation 并说明 excitation / identifiability；能用 support coverage / conservatism 检查 domain randomization，用 $\Delta x\approx v\tau$ 核算闭环延迟，并画出 identification / calibration → randomization → admission → paired real trials → failure update；能把 task success、recovery、unsafe proposal、shield / human intervention、executed violation 与 harm 分账 → 复习于 2026-12-06 / 12-08 / 12-12
 
 - **P3 Task and Motion Planning、技能图与长程任务执行**：能写出 symbolic action 的 precondition / add / delete effects 和 state transition，区分 task applicability 与 IK / collision / grasp / trajectory feasibility；能画出 task search → motion refinement → skill execution → effect verification → local recovery / global replan，解释 skill contract、Behavior Tree 的 Sequence / Fallback 与 LLM language score × affordance grounding 的边界，并用 grounding / geometry / control / verification / recovery / safety failure taxonomy 检查长程执行主张 → 复习于 2026-12-05 / 12-07 / 12-11
 

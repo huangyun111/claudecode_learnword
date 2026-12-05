@@ -127,7 +127,7 @@
 - ☑ **P1 Hierarchical RL、Options 与时间抽象**：把持续多步的闭环技能写成 initiation set、intra-option policy 与 termination function，从 MDP 推到 SMDP Bellman backup、intra-option learning、Option-Critic，并区分复用、层级次优、option collapse 与真实闭环证据　（2026-12-02 ✅）
 - ☑ **P2 Multi-Agent RL 与 Markov Game**：协作 / 竞争、joint policy、non-stationarity、centralized training with decentralized execution 与 multi-agent credit assignment　（2026-12-03 ✅）
 - ☑ **P3 Task and Motion Planning、技能图与长程任务执行**：symbolic task、continuous feasibility、behavior tree、replanning、LLM / VLM planner 与 grounded execution　（2026-12-04 ✅）
-- ☐ **P4 Sim-to-Real、系统辨识与机器人评估**：domain randomization、calibration、latency、hardware contract、paired real-world trials、recovery 与 safety ledger
+- ☑ **P4 Sim-to-Real、系统辨识与机器人评估**：domain randomization、calibration、latency、hardware contract、paired real-world trials、recovery 与 safety ledger　（2026-12-05 ✅）
 - ☐ **阶段 P 复盘 · 从抽象决策到可核验多主体真实执行**：把 hierarchy、coordination、task-motion interface、sim-to-real 与 independent system evidence 串成闭环
 
 ---
