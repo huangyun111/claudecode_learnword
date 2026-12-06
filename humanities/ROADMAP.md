@@ -2,7 +2,7 @@
 
 主线：搭一套「**看懂当下世界**」的通识框架 —— 不背年表，抓大转折、理因果链，每个模块都瞄准"解释今天还在发生的事"。
 
-已从 **模块 H2（地缘政治）** 起步，完成 H1–H15 主线及阶段复盘；当前进入 **模块 H16（生态、环境与气候治理）**。
+已从 **模块 H2（地缘政治）** 起步，完成 H1–H16 主线及阶段复盘；下一模块待扩展。
 每篇主线推进一个 ☐ 条目，讲完打勾并在 `STATE.md` 记录。
 
 ---
@@ -146,7 +146,7 @@
 - ☑ **H16-2 气候风险、暴露、脆弱性与适应**：hazard、exposure、vulnerability、adaptive capacity、resilience、maladaptation、loss and damage 与不平等　（2026-12-03 ✅）
 - ☑ **H16-3 能源转型与减排路径**：carbon budget、存量基础设施、可再生能源、电网、储能、工业与交通、negative emissions 及其 trade-off　（2026-12-04 ✅）
 - ☑ **H16-4 全球公地、气候正义与国际治理**：集体行动、历史排放、能力差异、NDC、climate finance、just transition 与可执行承诺　（2026-12-05 ✅）
-- ☐ **H16 阶段复盘 · 从地球能量到可纠错气候行动**：把 physical change、risk、adaptation、mitigation、distribution、governance 与 monitoring 串成闭环
+- ☑ **H16 阶段复盘 · 从地球能量到可纠错气候行动**：把 physical change、risk、adaptation、mitigation、distribution、governance 与 monitoring 串成闭环　（2026-12-06 ✅）
 
 ---
 

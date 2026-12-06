@@ -16,11 +16,13 @@
 
 ## 当前位置
 
-- 模块：**H16 · 生态、环境与气候治理（推进中）**
-- 下一篇主线：**H16 阶段复盘 · 从地球能量到可纠错气候行动**
+- 模块：**H16 · 生态、环境与气候治理（已完成主线及复盘）**
+- 下一篇主线：**待路线图扩展**
 - 节奏：每周 2–3 篇（建议和技术线错开，用零碎时间看）
 
 ## 已讲清单
+
+- 2026-12-06 · **H16 阶段复盘：从地球能量到可纠错气候行动** —— 从城市热浪预警离风险下降仍隔着 attribution、exposure、vulnerability、capacity 与 implementation 的场景出发，由球面平均吸收太阳能、$\Delta N=\Delta F-\lambda\Delta T$ 和 event risk ratio 分开 weather / climate、driver / response / feedback 与 detection / attribution；再把 hazard 经暴露、脆弱性和能力接到 direct / compound / cascading / transboundary risk，以 mitigation 改变未来 driver、adaptation 降低给定风险，并用 cumulative net emissions、Kaya Identity、能源系统重构和 maladaptation 约束“转型 / 适应已经成功”的主张；最后把 distributive / procedural / recognition / remedial justice、CBDR-RC、NDC、finance、transparency 与 Global Stocktake 串成物理—风险和行动—治理双回路，以 observation / attribution / commitment / implementation / outcome / distribution 分账支持可纠错气候行动
 
 - 2026-12-05 · **H16-4 全球公地、气候正义与国际治理** —— 从 stock pollution 的全球收益与本地成本错位出发，用 $S_{t+1}=S_t+E_t-R_t-N_t$ 说明气候为何形成跨国、跨代集体行动问题，同时指出重复互动、国内 co-benefit、透明度、finance 与技术扩散会改变 free-rider incentive；再区分 current / historical / per-capita / consumption emissions，以及 responsibility / capability / need / vulnerability，说明 CBDR-RC 怎样把共同参与与差异责任能力结合；随后拆开 Paris Agreement 的 procedural obligation 与 nationally determined outcome，串起 NDC → domestic implementation → Biennial Transparency Report / review → Global Stocktake → stronger NDC 的五年 ratchet；再把 climate finance 按 grant / loan、announced / disbursed、mitigation / adaptation / Loss and Damage、local access / debt / outcome 分账，并连接 technology / capacity、Article 6 的 additionality / permanence / leakage / double counting；最后以 distributive / procedural / recognition / remedial justice 和 target / baseline / scope / budget / owner / measurement / review / remedy 约束国际承诺的可执行性
 
@@ -139,6 +141,8 @@
 - 2026-10-19 · **H8 阶段复盘：可纠错的信息生态** —— 把公共领域的 access、agenda 与 frame、注意力市场的 visibility 分配、错误信息的 exposure—sharing—belief—action 链，以及 provenance、核验、friction、申诉和制度学习连成完整回路；健康生态不承诺消灭错误，而是让错误可见、纠正可达、分配权可问责
 
 ## 复习队列（轻量：记住"框架和洞见"，不必背细节）
+
+- **H16 阶段复盘：从地球能量到可纠错气候行动**：能沿 emissions / forcing → energy imbalance → climate distribution → hazard → exposure / vulnerability / capacity → impact → mitigation / adaptation → justice → implementation / monitoring / revision 串起物理—风险和行动—治理双回路；能用 event risk ratio、cumulative emissions、gross / residual / removal / net、maladaptation 与 NDC / transparency / GST 检查一项气候主张，并把 weather observation、attribution、policy input、implementation、outcome、distribution 与 governance 分账 → 复习于 2026-12-07 / 12-09 / 12-13
 
 - **H16-4 全球公地、气候正义与国际治理**：能用 stock / flow 与 local cost / global benefit 解释集体行动，区分 current / historical / per-capita / consumption emissions 与 responsibility / capability / need / vulnerability；能说明 CBDR-RC 与 NDC 的程序 / outcome 边界，画出 NDC → implementation → BTR / review → GST → stronger NDC，并按 grant / loan、announced / disbursed、mitigation / adaptation / Loss and Damage、access / debt / outcome 检查 climate finance，以 additionality / permanence / leakage / double counting 与 distributive / procedural / recognition / remedial justice 检查合作主张 → 复习于 2026-12-06 / 12-08 / 12-12
 

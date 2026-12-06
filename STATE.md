@@ -13,11 +13,13 @@
 
 ## 当前位置
 
-- 阶段：**P · 层级决策、多智能体与真实系统评估（推进中）**
-- 下一篇主菜：**阶段 P 复盘 · 从抽象决策到可核验多主体真实执行**
+- 阶段：**P · 层级决策、多智能体与真实系统评估（已完成主线及复盘）**
+- 下一篇主菜：**待路线图扩展**
 - 前沿速览节奏：建议每周二 / 周五各一次（最近：2026-11-27，robot world model 的预测—规划—真实闭环证据边界）
 
 ## 已讲清单
+
+- 2026-12-06 · **阶段 P 复盘：从抽象决策到可核验多主体真实执行** —— 从多机器人搬运中“各模块通过但接口失败”的场景出发，把 high-level option、decentralized actor、joint action、symbolic state、continuous trajectory 与真实 transition 写进同一系统；再从 $R_t^{(K)}+\gamma^K\max Q$ 的 SMDP target、随队友 policy 漂移的有效 transition、counterfactual advantage、symbolic precondition / effect 与 TAMP continuous constraints，接到 system identification、domain randomization 和 end-to-end latency；随后用 $P(H,C,F,R)=P(H)P(C\mid H)P(F\mid H,C)P(R\mid H,C,F)$ 说明模块高分不等于端到端高成功，并建立快 / 中 / 慢三层反馈回路；最后把 earliest failure、unassisted / recovered success、shield / human intervention、executed violation 与 harm 分账，约束多主体真实系统主张
 
 - 2026-12-05 · **P4 Sim-to-Real、系统辨识与机器人评估** —— 从仿真成功、真机因 observation / dynamics / actuation / timing / task contract 错位而失败的场景出发，把 reality gap 写成真实 transition 与 simulator family 的差异；再由一维质量—摩擦模型完整推出 system identification 的 least-squares normal equation，说明 excitation、identifiability、point estimate、parameter uncertainty 与 model discrepancy 的边界；随后把 domain randomization 写成跨参数分布的期望 return，并用 support coverage、conservatism 与 tail risk 解释随机化不应越宽越好；再以 $\Delta x\approx v\tau$ 连接 sensor / inference / network / queue / actuator latency，建立 coordinate / unit / timing / action / hardware / reset / safety contract；最后用冻结硬件与介入规则的配对真机试验，把 success、recovery、unsafe proposal、shield / human intervention、executed violation 与 harm 分账，约束 sim-to-real 与机器人安全主张
 
@@ -135,6 +137,8 @@
 - 2026-10-19 · **阶段 H 复盘：从主张到可核验决定** —— 把 claim 的 $P,T,K,O,\Pi,S$ 契约、constraint–mechanism–prediction 设计链、paired effect / uncertainty / harm decision rule、Results evidence routing、argument graph 与 rebuttal 修复串成一条可审计的论文论证闭环
 
 ## 复习队列（间隔复习：1天 / 3天 / 7天 后各回顾一次要点）
+
+- **阶段 P 复盘：从抽象决策到可核验多主体真实执行**：能画出 task contract → option / termination → joint coordination → symbolic / continuous feasibility → real execution → effect verification → recovery / replan → outcome / safety audit，手推 SMDP target、multi-agent effective transition、counterfactual advantage 与条件成功链；能用 earliest broken interface 定位 specification / hierarchy / coordination / grounding / transfer / verification / recovery / evidence failure，并把 unassisted、recovered、intervened、violated 与 harmed 分账 → 复习于 2026-12-07 / 12-09 / 12-13
 
 - **P4 Sim-to-Real、系统辨识与机器人评估**：能从 observation / dynamics / actuation / timing / task contract 拆解 reality gap，推出线性 system identification 的 least-squares normal equation 并说明 excitation / identifiability；能用 support coverage / conservatism 检查 domain randomization，用 $\Delta x\approx v\tau$ 核算闭环延迟，并画出 identification / calibration → randomization → admission → paired real trials → failure update；能把 task success、recovery、unsafe proposal、shield / human intervention、executed violation 与 harm 分账 → 复习于 2026-12-06 / 12-08 / 12-12
 
