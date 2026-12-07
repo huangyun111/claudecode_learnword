@@ -1,7 +1,7 @@
 # 知识路线图（ROADMAP）
 
-主线：**可控密集预测 → 可控生成 → 世界模型 → 研究证据链 → 论文论证与学术表达 → 主动感知闭环 → 空间智能 → 具身策略 → 多主体真实系统**。
-已从 **阶段 B（可控生成 / 扩散系统化）** 起步，完成 A–P 主线及阶段复盘；下一阶段待扩展。
+主线：**可控密集预测 → 可控生成 → 世界模型 → 研究证据链 → 论文论证与学术表达 → 主动感知闭环 → 空间智能 → 具身策略 → 多主体真实系统 → 人机协作与可部署自主**。
+已从 **阶段 B（可控生成 / 扩散系统化）** 起步，完成 A–P 主线及阶段复盘；当前进入阶段 Q。
 每天主菜推进一个 ☐ 条目，讲完打勾并在 `STATE.md` 记录。
 
 ---
@@ -129,6 +129,14 @@
 - ☑ **P3 Task and Motion Planning、技能图与长程任务执行**：symbolic task、continuous feasibility、behavior tree、replanning、LLM / VLM planner 与 grounded execution　（2026-12-04 ✅）
 - ☑ **P4 Sim-to-Real、系统辨识与机器人评估**：domain randomization、calibration、latency、hardware contract、paired real-world trials、recovery 与 safety ledger　（2026-12-05 ✅）
 - ☑ **阶段 P 复盘 · 从抽象决策到可核验多主体真实执行**：把 hierarchy、coordination、task-motion interface、sim-to-real 与 independent system evidence 串成闭环　（2026-12-06 ✅）
+
+## 阶段 Q · Human–Robot Interaction、Shared Autonomy 与可部署安全
+
+- ☑ **Q1 Shared Autonomy、意图推断与控制权**：把 human goal 写成 hidden variable，用 Bayesian filtering 从输入更新 belief，在整份 goal distribution 上选择 assistance，并区分 confidence、task efficiency、control authority、agency 与 unknown-goal failure　（2026-12-07 ✅）
+- ☐ **Q2 Human–Robot Interaction、互相适应与信任校准**：人怎样从反馈形成 robot capability model，机器人怎样面对 user adaptation；区分 trust、reliance、compliance、transparency、legibility 与恰当校准
+- ☐ **Q3 Robot Safety Engineering、Hazard Analysis 与 Runtime Assurance**：从 hazard / accident / risk、FMEA / fault tree / STPA 到 safety envelope、shield、redundancy、monitor、fallback 与 assurance case
+- ☐ **Q4 Robot Foundation Model 的系统评估与部署治理**：从 benchmark / demo 走向 frozen task contract、long-tail scenario、human override、data provenance、incident response、version admission 与 post-deployment monitoring
+- ☐ **阶段 Q 复盘 · 从人的意图到可核验的人机共同控制**：把 intent belief、interaction、trust calibration、hazard control、runtime assurance 与 lifecycle evidence 串成可部署协作闭环
 
 ---
 

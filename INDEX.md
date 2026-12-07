@@ -4,6 +4,7 @@
 
 | 日期 | 主菜标题 | 阶段 | 标签 |
 |---|---|---|---|
+| 2026-12-07 | 机器人越懂你，为什么越可能替你做错：Shared Autonomy、意图推断与控制权 | Q1 | shared autonomy, assistive teleoperation, human intent inference, Bayesian filtering, POMDP, arbitration, control authority, unknown goal, user agency, human-robot interaction |
 | 2026-12-06 | 阶段 P 复盘：从抽象决策到可核验的多主体真实执行 | P·复盘 | hierarchical reinforcement learning, options, multi-agent reinforcement learning, Markov game, CTDE, task and motion planning, behavior tree, sim-to-real, system identification, robot evaluation, recovery, safety evidence |
 | 2026-12-05 | 仿真里百发百中，为什么真机一上电就失手：Sim-to-Real、系统辨识与机器人评估 | P4 | sim-to-real, reality gap, system identification, domain randomization, calibration, latency, hardware contract, paired real-world trials, recovery, robot safety |
 | 2026-12-04 | 会列步骤，为什么还不会做事：Task and Motion Planning、技能图与 Grounded Execution | P3 | task and motion planning, symbolic planning, motion planning, continuous feasibility, skill graph, behavior tree, replanning, LLM planner, affordance grounding, long-horizon execution, safety verification |

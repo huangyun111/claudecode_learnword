@@ -13,11 +13,13 @@
 
 ## 当前位置
 
-- 阶段：**P · 层级决策、多智能体与真实系统评估（已完成主线及复盘）**
-- 下一篇主菜：**待路线图扩展**
+- 阶段：**Q · Human–Robot Interaction、Shared Autonomy 与可部署安全（进行中）**
+- 下一篇主菜：**Q2 Human–Robot Interaction、互相适应与信任校准**
 - 前沿速览节奏：建议每周二 / 周五各一次（最近：2026-11-27，robot world model 的预测—规划—真实闭环证据边界）
 
 ## 已讲清单
+
+- 2026-12-07 · **Q1 Shared Autonomy、意图推断与控制权** —— 从机械臂把纠正输入继续误读为目标证据的场景出发，区分 direct teleoperation、full autonomy 与 shared autonomy，把 human goal 写成 hidden variable，并由 $P(u_t^H\mid x_t,g)$ 完整推出离散 goal 的 Bayesian belief update；再用 Boltzmann soft-rational model 说明 human-model assumption，比较 predict-then-blend 的过早承诺与 $\arg\min_{u^R}\sum_g b_t(g)Q_g$ 的 distribution-aware assistance，连接 POMDP / QMDP 的计算与 information-gathering 边界；随后区分 posterior entropy、closed-world confidence、unknown goal 与 control authority，把 human input 同时作为 command / evidence，并以 task、effort、conflict、risk、agency、override、intervention 与 harm 分账约束“机器人更懂人”的主张
 
 - 2026-12-06 · **阶段 P 复盘：从抽象决策到可核验多主体真实执行** —— 从多机器人搬运中“各模块通过但接口失败”的场景出发，把 high-level option、decentralized actor、joint action、symbolic state、continuous trajectory 与真实 transition 写进同一系统；再从 $R_t^{(K)}+\gamma^K\max Q$ 的 SMDP target、随队友 policy 漂移的有效 transition、counterfactual advantage、symbolic precondition / effect 与 TAMP continuous constraints，接到 system identification、domain randomization 和 end-to-end latency；随后用 $P(H,C,F,R)=P(H)P(C\mid H)P(F\mid H,C)P(R\mid H,C,F)$ 说明模块高分不等于端到端高成功，并建立快 / 中 / 慢三层反馈回路；最后把 earliest failure、unassisted / recovered success、shield / human intervention、executed violation 与 harm 分账，约束多主体真实系统主张
 
@@ -137,6 +139,8 @@
 - 2026-10-19 · **阶段 H 复盘：从主张到可核验决定** —— 把 claim 的 $P,T,K,O,\Pi,S$ 契约、constraint–mechanism–prediction 设计链、paired effect / uncertainty / harm decision rule、Results evidence routing、argument graph 与 rebuttal 修复串成一条可审计的论文论证闭环
 
 ## 复习队列（间隔复习：1天 / 3天 / 7天 后各回顾一次要点）
+
+- **Q1 Shared Autonomy、意图推断与控制权**：能把 human goal 写成 hidden variable，推出 $b_{t+1}(g)\propto P(u_t^H\mid x_t,g)b_t(g)$，解释 Boltzmann human likelihood、predict-then-blend 与 belief-aware expected-cost assistance 的差异，以及 QMDP 的“一步后 hidden state 近似可知”边界；能区分 posterior entropy / correctness、known / unknown goal、command / evidence、task efficiency / agency，并用 override / conflict / intervention / harm 检查共同控制主张 → 复习于 2026-12-08 / 12-10 / 12-14
 
 - **阶段 P 复盘：从抽象决策到可核验多主体真实执行**：能画出 task contract → option / termination → joint coordination → symbolic / continuous feasibility → real execution → effect verification → recovery / replan → outcome / safety audit，手推 SMDP target、multi-agent effective transition、counterfactual advantage 与条件成功链；能用 earliest broken interface 定位 specification / hierarchy / coordination / grounding / transfer / verification / recovery / evidence failure，并把 unassisted、recovered、intervened、violated 与 harmed 分账 → 复习于 2026-12-07 / 12-09 / 12-13
 

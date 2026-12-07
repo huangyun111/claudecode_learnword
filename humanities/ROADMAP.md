@@ -2,7 +2,7 @@
 
 主线：搭一套「**看懂当下世界**」的通识框架 —— 不背年表，抓大转折、理因果链，每个模块都瞄准"解释今天还在发生的事"。
 
-已从 **模块 H2（地缘政治）** 起步，完成 H1–H16 主线及阶段复盘；下一模块待扩展。
+已从 **模块 H2（地缘政治）** 起步，完成 H1–H16 主线及阶段复盘；当前进入模块 H17。
 每篇主线推进一个 ☐ 条目，讲完打勾并在 `STATE.md` 记录。
 
 ---
@@ -147,6 +147,15 @@
 - ☑ **H16-3 能源转型与减排路径**：carbon budget、存量基础设施、可再生能源、电网、储能、工业与交通、negative emissions 及其 trade-off　（2026-12-04 ✅）
 - ☑ **H16-4 全球公地、气候正义与国际治理**：集体行动、历史排放、能力差异、NDC、climate finance、just transition 与可执行承诺　（2026-12-05 ✅）
 - ☑ **H16 阶段复盘 · 从地球能量到可纠错气候行动**：把 physical change、risk、adaptation、mitigation、distribution、governance 与 monitoring 串成闭环　（2026-12-06 ✅）
+
+## 模块 H17 · 语言、意义与沟通
+> 解决：声音和文字怎样获得意义，人为什么能“说得少、听得多”，共同语言、标准与媒介又怎样扩大协作并重排身份和权力
+
+- ☑ **H17-1 语言、意义、语境与 Speech Act**：从 phonology / morphology / syntax 到 semantics / pragmatics，区分 meaning / reference、literal content / implicature 与 locution / illocution / perlocution，用 common ground 与 repair 理解日常沟通　（2026-12-07 ✅）
+- ☐ **H17-2 语言变化、接触、书写与标准语**：声音、词义和语法怎样变化，迁移、贸易、征服、教育、印刷与行政怎样塑造 lingua franca、standard language、方言地位与身份
+- ☐ **H17-3 翻译、跨文化沟通与不可直译性**：区分词对词替换、meaning、function、genre 与 audience，理解 linguistic relativity 的解释力、误用和制度翻译的责任
+- ☐ **H17-4 数字媒介、平台与生成式语言技术**：搜索、推荐、机器翻译、LLM、平台规范和内容审核怎样改变可见性、作者性、语言多样性与公共沟通
+- ☐ **H17 阶段复盘 · 从符号到可纠错的共同理解**：把 form、meaning、context、speech act、language change、translation、media 与 repair 串成语言—社会反馈链
 
 ---
 
