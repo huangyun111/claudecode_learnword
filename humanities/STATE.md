@@ -17,10 +17,12 @@
 ## 当前位置
 
 - 模块：**H17 · 语言、意义与沟通（进行中）**
-- 下一篇主线：**H17-2 语言变化、接触、书写与标准语**
+- 下一篇主线：**H17-3 翻译、跨文化沟通与不可直译性**
 - 节奏：每周 2–3 篇（建议和技术线错开，用零碎时间看）
 
 ## 已讲清单
+
+- 2026-12-08 · **H17-2 语言变化、接触、书写与标准语** —— 从同为标准文字的两封信仍会暴露时代差异出发，把 language change 写成 variation → innovation → diffusion → conventionalization，区分 assimilation / reduction / merger / split / chain shift、semantic broadening / narrowing / metaphor 与 grammaticalization；再把迁移、贸易、教育和权力带来的 borrowing、code-switching 与 language choice 接入 contact ecology，说明 lingua franca 同时降低协作成本并重分学习门槛；随后区分 linguistic distance 与 sociopolitical status，解释 dialect 并非不完整 standard；最后用 writing / printing / schooling / administration 串起 selection、codification、elaboration、acceptance / implementation，说明标准语既是共同接口也是机会分配接口，并以多语教育、公共服务、跨代传递和地方语言资源约束语言政策判断
 
 - 2026-12-07 · **H17-1 语言、意义、语境与 Speech Act** —— 从“你能把窗关一下吗”字面是能力问句、实际常是请求的场景出发，搭起 phonetics / phonology / morphology / syntax / semantics / pragmatics 的层级地图；再区分 expression、concept / sense 与 reference，用 indexical 和 compositionality 说明词典与结构怎样约束内容、语境又怎样填入 speaker / time / place；随后用 Grice 的 Quantity / Quality / Relation / Manner 和 $P(m\mid u,c)\propto P(u\mid m,c)P(m\mid c)$ 解释 conversational implicature，以 locution / illocution / perlocution 说明语言怎样完成请求、承诺与警告；最后把 common ground、presupposition、authority、power / incentive 与 clarification / repair 接入沟通闭环，约束“听懂字面就等于理解”的判断
 
@@ -143,6 +145,8 @@
 - 2026-10-19 · **H8 阶段复盘：可纠错的信息生态** —— 把公共领域的 access、agenda 与 frame、注意力市场的 visibility 分配、错误信息的 exposure—sharing—belief—action 链，以及 provenance、核验、friction、申诉和制度学习连成完整回路；健康生态不承诺消灭错误，而是让错误可见、纠正可达、分配权可问责
 
 ## 复习队列（轻量：记住"框架和洞见"，不必背细节）
+
+- **H17-2 语言变化、接触、书写与标准语**：能沿 variation → innovation → diffusion → conventionalization 解释 change，区分 sound / semantic / grammatical change 与 borrowing / code-switching；能说明 writing / printing 怎样支持 codification 与跨时空协作，并用 selection / codification / elaboration / acceptance 检查标准化过程；能把 linguistic distance 与 sociopolitical status 分开，说明 standard 同时是共同接口与机会分配接口，再以共同语能力、地方语言跨代传递、多语教育和公共服务检查政策后果 → 复习于 2026-12-09 / 12-11 / 12-15
 
 - **H17-1 语言、意义、语境与 Speech Act**：能沿 signal / form → conventional meaning → context-dependent content → implicature / speech act → response → common-ground update / repair 串起沟通链；能区分 phonology / morphology / syntax / semantics / pragmatics、meaning / reference、locution / illocution / perlocution，并用 indexical、Gricean maxims、presupposition、authority 与 clarification 定位一次误解发生在 signal、结构、指代、背景、权限还是 incentive → 复习于 2026-12-08 / 12-10 / 12-14
 

@@ -14,10 +14,12 @@
 ## 当前位置
 
 - 阶段：**Q · Human–Robot Interaction、Shared Autonomy 与可部署安全（进行中）**
-- 下一篇主菜：**Q2 Human–Robot Interaction、互相适应与信任校准**
+- 下一篇主菜：**Q3 Robot Safety Engineering、Hazard Analysis 与 Runtime Assurance**
 - 前沿速览节奏：建议每周二 / 周五各一次（最近：2026-11-27，robot world model 的预测—规划—真实闭环证据边界）
 
 ## 已讲清单
+
+- 2026-12-08 · **Q2 Human–Robot Interaction、互相适应与信任校准** —— 从“机器人 95% 成功为何仍不等于值得依赖”出发，区分 trust、reliance、compliance 与 self-confidence，并由 robot success / failure、manual loss 和 supervision cost 完整推出 $q_t>(L_F+C_R-L_H)/(L_F-L_S)$ 的 reliance threshold；再用 context-specific calibration error 与 Beta–Bernoulli posterior 说明 capability belief 必须按场景更新，不能用 easy success 掩盖 hard failure；随后用 $P(\xi\mid g)$ / $P(g\mid\xi_{0:t})$ 区分 predictability 与 legibility，把 transparency 接到 mental-model accuracy 而非信息量；最后将 human / robot 双向更新写成 mutual-adaptation dynamic system，以 adaptation contract、timescale separation、bounded update、mode indicator、rollback、human-cost ledger 和 task / safety endpoints 约束“更信任、更协作”的主张
 
 - 2026-12-07 · **Q1 Shared Autonomy、意图推断与控制权** —— 从机械臂把纠正输入继续误读为目标证据的场景出发，区分 direct teleoperation、full autonomy 与 shared autonomy，把 human goal 写成 hidden variable，并由 $P(u_t^H\mid x_t,g)$ 完整推出离散 goal 的 Bayesian belief update；再用 Boltzmann soft-rational model 说明 human-model assumption，比较 predict-then-blend 的过早承诺与 $\arg\min_{u^R}\sum_g b_t(g)Q_g$ 的 distribution-aware assistance，连接 POMDP / QMDP 的计算与 information-gathering 边界；随后区分 posterior entropy、closed-world confidence、unknown goal 与 control authority，把 human input 同时作为 command / evidence，并以 task、effort、conflict、risk、agency、override、intervention 与 harm 分账约束“机器人更懂人”的主张
 
@@ -139,6 +141,8 @@
 - 2026-10-19 · **阶段 H 复盘：从主张到可核验决定** —— 把 claim 的 $P,T,K,O,\Pi,S$ 契约、constraint–mechanism–prediction 设计链、paired effect / uncertainty / harm decision rule、Results evidence routing、argument graph 与 rebuttal 修复串成一条可审计的论文论证闭环
 
 ## 复习队列（间隔复习：1天 / 3天 / 7天 后各回顾一次要点）
+
+- **Q2 Human–Robot Interaction、互相适应与信任校准**：能区分 trust / reliance / compliance / self-confidence，由 expected loss 推出 reliance threshold，并用 context-specific capability、calibration error 与 Beta–Bernoulli update 检查 overtrust / undertrust；能从 $P(\xi\mid g)$ 与 $P(g\mid\xi_{0:t})$ 区分 predictability / legibility，说明 transparency 为什么要落到 mental-model accuracy；能画出 human / robot 双向 adaptation loop，并用 policy chasing、silent adaptation、human over-accommodation、bounded update、rollback 与 human-cost / safety ledger 检查 mutual-adaptation claim → 复习于 2026-12-09 / 12-11 / 12-15
 
 - **Q1 Shared Autonomy、意图推断与控制权**：能把 human goal 写成 hidden variable，推出 $b_{t+1}(g)\propto P(u_t^H\mid x_t,g)b_t(g)$，解释 Boltzmann human likelihood、predict-then-blend 与 belief-aware expected-cost assistance 的差异，以及 QMDP 的“一步后 hidden state 近似可知”边界；能区分 posterior entropy / correctness、known / unknown goal、command / evidence、task efficiency / agency，并用 override / conflict / intervention / harm 检查共同控制主张 → 复习于 2026-12-08 / 12-10 / 12-14
 

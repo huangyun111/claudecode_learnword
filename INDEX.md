@@ -4,6 +4,7 @@
 
 | 日期 | 主菜标题 | 阶段 | 标签 |
 |---|---|---|---|
+| 2026-12-08 | 机器人每次都成功，为什么人仍可能不敢用：HRI、互相适应与信任校准 | Q2 | human-robot interaction, mutual adaptation, trust calibration, reliance, compliance, transparency, legibility, predictability, mental model, human factors |
 | 2026-12-07 | 机器人越懂你，为什么越可能替你做错：Shared Autonomy、意图推断与控制权 | Q1 | shared autonomy, assistive teleoperation, human intent inference, Bayesian filtering, POMDP, arbitration, control authority, unknown goal, user agency, human-robot interaction |
 | 2026-12-06 | 阶段 P 复盘：从抽象决策到可核验的多主体真实执行 | P·复盘 | hierarchical reinforcement learning, options, multi-agent reinforcement learning, Markov game, CTDE, task and motion planning, behavior tree, sim-to-real, system identification, robot evaluation, recovery, safety evidence |
 | 2026-12-05 | 仿真里百发百中，为什么真机一上电就失手：Sim-to-Real、系统辨识与机器人评估 | P4 | sim-to-real, reality gap, system identification, domain randomization, calibration, latency, hardware contract, paired real-world trials, recovery, robot safety |
