@@ -4,6 +4,7 @@
 
 | 日期 | 主题标题 | 模块 | 标签 |
 |---|---|---|---|
+| 2026-12-09 | 每个词都译对了，为什么整句话仍可能译错：翻译、跨文化沟通与不可直译性 | H17-3 | translation, equivalence, pragmatics, speech act, genre, audience, register, untranslatability, linguistic relativity, institutional translation, terminology, machine translation, intercultural communication |
 | 2026-12-08 | 大家都说同一种话，为什么仍会越说越不一样：语言变化、接触、书写与标准语 | H17-2 | language change, sound change, semantic change, grammaticalization, language contact, borrowing, writing, printing, standard language, dialect, lingua franca, language policy, identity |
 | 2026-12-07 | “你能把窗关一下吗”为什么不是能力测试：语言、意义与语境怎样共同工作 | H17-1 | language, sign, phonology, morphology, syntax, semantics, pragmatics, reference, context, indexical, implicature, speech act, common ground, presupposition, repair |
 | 2026-12-06 | 一场热浪怎样走到一份可执行政策：从地球能量到可纠错气候行动 | H16·复盘 | climate, Earth energy budget, detection and attribution, climate risk, vulnerability, adaptation, mitigation, carbon budget, energy transition, climate justice, Paris Agreement, NDC, transparency, feedback |

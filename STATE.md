@@ -14,10 +14,12 @@
 ## 当前位置
 
 - 阶段：**Q · Human–Robot Interaction、Shared Autonomy 与可部署安全（进行中）**
-- 下一篇主菜：**Q3 Robot Safety Engineering、Hazard Analysis 与 Runtime Assurance**
-- 前沿速览节奏：建议每周二 / 周五各一次（最近：2026-11-27，robot world model 的预测—规划—真实闭环证据边界）
+- 下一篇主菜：**Q4 Robot Foundation Model 的系统评估与部署治理**
+- 前沿速览节奏：建议每周二 / 周五各一次（最近：2026-12-09，ISO 10218-1:2025 与 NASA Runtime Assurance 的设计—监测—回退证据链）
 
 ## 已讲清单
+
+- 2026-12-09 · **Q3 Robot Safety Engineering、Hazard Analysis 与 Runtime Assurance** —— 从“组件都正常为何系统仍会伤人”出发，区分 loss / accident、hazard、risk、failure 与 reliability / safety，说明 $R=P\times S$ 和 FMEA 的 $RPN=S\times O\times D$ 只能辅助排序而不能替代灾难性风险判断；再比较 FMEA 的 bottom-up failure effects、FTA 的 top-down cut sets / common-cause assumption 与 STPA 的 control structure / unsafe control action，说明 normal interaction、timing 和反馈失配也能产生 loss；随后由 reaction distance 与 braking distance 推出 $d_{safe}=v\tau+v^2/(2a_{min})+m$，把 safety envelope 接到 Simplex / Runtime Assurance 的 advanced controller、可信 monitor、recoverable set、verified fallback 与 switching；最后用 hierarchy of controls、diverse redundancy、fault injection、unsafe proposal / intervention / executed violation / harm 分账及 Claim–Argument–Evidence assurance case 约束“有安全层就安全”的主张
 
 - 2026-12-08 · **Q2 Human–Robot Interaction、互相适应与信任校准** —— 从“机器人 95% 成功为何仍不等于值得依赖”出发，区分 trust、reliance、compliance 与 self-confidence，并由 robot success / failure、manual loss 和 supervision cost 完整推出 $q_t>(L_F+C_R-L_H)/(L_F-L_S)$ 的 reliance threshold；再用 context-specific calibration error 与 Beta–Bernoulli posterior 说明 capability belief 必须按场景更新，不能用 easy success 掩盖 hard failure；随后用 $P(\xi\mid g)$ / $P(g\mid\xi_{0:t})$ 区分 predictability 与 legibility，把 transparency 接到 mental-model accuracy 而非信息量；最后将 human / robot 双向更新写成 mutual-adaptation dynamic system，以 adaptation contract、timescale separation、bounded update、mode indicator、rollback、human-cost ledger 和 task / safety endpoints 约束“更信任、更协作”的主张
 
@@ -141,6 +143,8 @@
 - 2026-10-19 · **阶段 H 复盘：从主张到可核验决定** —— 把 claim 的 $P,T,K,O,\Pi,S$ 契约、constraint–mechanism–prediction 设计链、paired effect / uncertainty / harm decision rule、Results evidence routing、argument graph 与 rebuttal 修复串成一条可审计的论文论证闭环
 
 ## 复习队列（间隔复习：1天 / 3天 / 7天 后各回顾一次要点）
+
+- **Q3 Robot Safety Engineering、Hazard Analysis 与 Runtime Assurance**：能区分 loss / hazard / risk / failure 与 reliability / safety，说明 FMEA、FTA、STPA 分别从 component failure、top event 和 control interaction 找什么；能推出 $d_{safe}=v\tau+v^2/(2a_{min})+m$，画出 advanced controller → monitor / switch → verified fallback 的 RTA 架构，并用 common-cause redundancy、fault injection、unsafe proposal / intervention / executed violation / harm 与 assurance case 检查安全主张 → 复习于 2026-12-10 / 12-12 / 12-16
 
 - **Q2 Human–Robot Interaction、互相适应与信任校准**：能区分 trust / reliance / compliance / self-confidence，由 expected loss 推出 reliance threshold，并用 context-specific capability、calibration error 与 Beta–Bernoulli update 检查 overtrust / undertrust；能从 $P(\xi\mid g)$ 与 $P(g\mid\xi_{0:t})$ 区分 predictability / legibility，说明 transparency 为什么要落到 mental-model accuracy；能画出 human / robot 双向 adaptation loop，并用 policy chasing、silent adaptation、human over-accommodation、bounded update、rollback 与 human-cost / safety ledger 检查 mutual-adaptation claim → 复习于 2026-12-09 / 12-11 / 12-15
 

@@ -17,10 +17,12 @@
 ## 当前位置
 
 - 模块：**H17 · 语言、意义与沟通（进行中）**
-- 下一篇主线：**H17-3 翻译、跨文化沟通与不可直译性**
+- 下一篇主线：**H17-4 数字媒介、平台与生成式语言技术**
 - 节奏：每周 2–3 篇（建议和技术线错开，用零碎时间看）
 
 ## 已讲清单
+
+- 2026-12-09 · **H17-3 翻译、跨文化沟通与不可直译性** —— 从 `may` 被译成“必须”会把权利改成义务出发，把 translation 写成 source form → contextual meaning → speech act / institution → genre / audience → target interpretation / action → repair，区分 reference、propositional content、function、register、genre 与 effect；再用多目标 quality map 说明 equivalence 不等于 identity，逐层分析 polysemy、collocation、grammatical packaging、idiom 以及 lexical / cultural-institutional / pragmatic / formal / intertextual gap，说明“不可直译”通常是无法用一个短表达零损耗保存全部关系而非不可理解；随后区分 linguistic determinism 与可检验的弱 linguistic relativity，把跨文化差异还原到 role、power、risk、common ground 与 clarification；最后以 accuracy / modality / terminology / genre / audience、权威 parallel text、domain validation、read-back、provenance、version control 和 correction path 约束法律、医疗、安全与 machine translation 的制度责任
 
 - 2026-12-08 · **H17-2 语言变化、接触、书写与标准语** —— 从同为标准文字的两封信仍会暴露时代差异出发，把 language change 写成 variation → innovation → diffusion → conventionalization，区分 assimilation / reduction / merger / split / chain shift、semantic broadening / narrowing / metaphor 与 grammaticalization；再把迁移、贸易、教育和权力带来的 borrowing、code-switching 与 language choice 接入 contact ecology，说明 lingua franca 同时降低协作成本并重分学习门槛；随后区分 linguistic distance 与 sociopolitical status，解释 dialect 并非不完整 standard；最后用 writing / printing / schooling / administration 串起 selection、codification、elaboration、acceptance / implementation，说明标准语既是共同接口也是机会分配接口，并以多语教育、公共服务、跨代传递和地方语言资源约束语言政策判断
 
@@ -145,6 +147,8 @@
 - 2026-10-19 · **H8 阶段复盘：可纠错的信息生态** —— 把公共领域的 access、agenda 与 frame、注意力市场的 visibility 分配、错误信息的 exposure—sharing—belief—action 链，以及 provenance、核验、friction、申诉和制度学习连成完整回路；健康生态不承诺消灭错误，而是让错误可见、纠正可达、分配权可问责
 
 ## 复习队列（轻量：记住"框架和洞见"，不必背细节）
+
+- **H17-3 翻译、跨文化沟通与不可直译性**：能沿 source form → contextual meaning → speech act / genre → target interpretation / action → repair 检查一项翻译，区分 word correspondence / functional equivalence、lexical gap / institutional mismatch 与 linguistic determinism / relativity；能说明不可直译为何常是多维关系不能零损耗压进一个短表达，并用 accuracy、modality、terminology、audience、parallel text、domain review、read-back、version control 与 correction path 检查高风险制度翻译 → 复习于 2026-12-10 / 12-12 / 12-16
 
 - **H17-2 语言变化、接触、书写与标准语**：能沿 variation → innovation → diffusion → conventionalization 解释 change，区分 sound / semantic / grammatical change 与 borrowing / code-switching；能说明 writing / printing 怎样支持 codification 与跨时空协作，并用 selection / codification / elaboration / acceptance 检查标准化过程；能把 linguistic distance 与 sociopolitical status 分开，说明 standard 同时是共同接口与机会分配接口，再以共同语能力、地方语言跨代传递、多语教育和公共服务检查政策后果 → 复习于 2026-12-09 / 12-11 / 12-15
 
