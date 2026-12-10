@@ -14,10 +14,12 @@
 ## 当前位置
 
 - 阶段：**Q · Human–Robot Interaction、Shared Autonomy 与可部署安全（进行中）**
-- 下一篇主菜：**Q4 Robot Foundation Model 的系统评估与部署治理**
+- 下一篇主菜：**阶段 Q 复盘 · 从人的意图到可核验的人机共同控制**
 - 前沿速览节奏：建议每周二 / 周五各一次（最近：2026-12-09，ISO 10218-1:2025 与 NASA Runtime Assurance 的设计—监测—回退证据链）
 
 ## 已讲清单
+
+- 2026-12-10 · **Q4 Robot Foundation Model 的系统评估与部署治理** —— 从“benchmark 95% 为何仍不能上线”出发，区分 model、policy、robot system 与 deployment，把准入对象写成 task / observation / action / ODD / human / safety / version 的冻结合同；再用 hazard、coverage hole、incident 与现场变化生成 long-tail scenario matrix，以条件概率链说明模块分数不能按独立假设冒充系统成功，并从 binomial score inequality 完整推出 Wilson interval；随后用 critical subgroup LCB、incumbent regression、override tail latency、harm 与 executed violation 建 version admission hard gate，把 unassisted / recovered / assisted success 及 unsafe proposal / intervention / violation / harm 分账；最后以 data provenance、shadow / canary / bounded rollout、field monitoring、incident response、rollback 与独立 re-admission 约束“模型更强所以应该上线”的主张
 
 - 2026-12-09 · **Q3 Robot Safety Engineering、Hazard Analysis 与 Runtime Assurance** —— 从“组件都正常为何系统仍会伤人”出发，区分 loss / accident、hazard、risk、failure 与 reliability / safety，说明 $R=P\times S$ 和 FMEA 的 $RPN=S\times O\times D$ 只能辅助排序而不能替代灾难性风险判断；再比较 FMEA 的 bottom-up failure effects、FTA 的 top-down cut sets / common-cause assumption 与 STPA 的 control structure / unsafe control action，说明 normal interaction、timing 和反馈失配也能产生 loss；随后由 reaction distance 与 braking distance 推出 $d_{safe}=v\tau+v^2/(2a_{min})+m$，把 safety envelope 接到 Simplex / Runtime Assurance 的 advanced controller、可信 monitor、recoverable set、verified fallback 与 switching；最后用 hierarchy of controls、diverse redundancy、fault injection、unsafe proposal / intervention / executed violation / harm 分账及 Claim–Argument–Evidence assurance case 约束“有安全层就安全”的主张
 
@@ -143,6 +145,8 @@
 - 2026-10-19 · **阶段 H 复盘：从主张到可核验决定** —— 把 claim 的 $P,T,K,O,\Pi,S$ 契约、constraint–mechanism–prediction 设计链、paired effect / uncertainty / harm decision rule、Results evidence routing、argument graph 与 rebuttal 修复串成一条可审计的论文论证闭环
 
 ## 复习队列（间隔复习：1天 / 3天 / 7天 后各回顾一次要点）
+
+- **Q4 Robot Foundation Model 的系统评估与部署治理**：能区分 model / policy / robot system / deployment，写出 task / observation / action / ODD / human / safety / version 冻结合同；能用 hazard、coverage、incident 与 change log 生成 scenario matrix，从 score inequality 推出 Wilson LCB，并用 critical subgroup、incumbent regression、override p95、harm / executed violation 建 admission gate；能说明 data provenance、shadow / canary、field monitoring、rollback 与独立 re-admission 怎样形成 lifecycle governance → 复习于 2026-12-11 / 12-13 / 12-17
 
 - **Q3 Robot Safety Engineering、Hazard Analysis 与 Runtime Assurance**：能区分 loss / hazard / risk / failure 与 reliability / safety，说明 FMEA、FTA、STPA 分别从 component failure、top event 和 control interaction 找什么；能推出 $d_{safe}=v\tau+v^2/(2a_{min})+m$，画出 advanced controller → monitor / switch → verified fallback 的 RTA 架构，并用 common-cause redundancy、fault injection、unsafe proposal / intervention / executed violation / harm 与 assurance case 检查安全主张 → 复习于 2026-12-10 / 12-12 / 12-16
 

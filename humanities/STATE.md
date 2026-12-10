@@ -17,10 +17,12 @@
 ## 当前位置
 
 - 模块：**H17 · 语言、意义与沟通（进行中）**
-- 下一篇主线：**H17-4 数字媒介、平台与生成式语言技术**
+- 下一篇主线：**H17 阶段复盘 · 从符号到可纠错的共同理解**
 - 节奏：每周 2–3 篇（建议和技术线错开，用零碎时间看）
 
 ## 已讲清单
+
+- 2026-12-10 · **H17-4 数字媒介、平台与生成式语言技术** —— 从同一事件经 search、personalized feed 与 LLM answer 形成三个信息世界出发，把数字沟通写成 source / publication → indexing → retrieval / ranking → recommendation / translation / generation → moderation → attention / action → feedback 的循环，区分 content、visibility、credibility 与 virality；再把 search 拆为收录、检索与注意，把 recommendation 写成 exposure 先于 observed preference 的 intervention loop，说明平台既测量也塑造偏好；随后分析 moderation action、理由、申诉与跨语言 error，说明全球统一 policy 不等于平等执行，并讨论机器翻译的 data asymmetry、pivot loss、standard-language bias 与 substitution effect；最后把 LLM 的 source / uncertainty compression、分布式 authorship、provenance 不等于 truth、生成成本下降后的核验稀缺，以及 legality / proportionality / transparency / contestability / equality 接成可纠错的数字公共沟通链
 
 - 2026-12-09 · **H17-3 翻译、跨文化沟通与不可直译性** —— 从 `may` 被译成“必须”会把权利改成义务出发，把 translation 写成 source form → contextual meaning → speech act / institution → genre / audience → target interpretation / action → repair，区分 reference、propositional content、function、register、genre 与 effect；再用多目标 quality map 说明 equivalence 不等于 identity，逐层分析 polysemy、collocation、grammatical packaging、idiom 以及 lexical / cultural-institutional / pragmatic / formal / intertextual gap，说明“不可直译”通常是无法用一个短表达零损耗保存全部关系而非不可理解；随后区分 linguistic determinism 与可检验的弱 linguistic relativity，把跨文化差异还原到 role、power、risk、common ground 与 clarification；最后以 accuracy / modality / terminology / genre / audience、权威 parallel text、domain validation、read-back、provenance、version control 和 correction path 约束法律、医疗、安全与 machine translation 的制度责任
 
@@ -147,6 +149,8 @@
 - 2026-10-19 · **H8 阶段复盘：可纠错的信息生态** —— 把公共领域的 access、agenda 与 frame、注意力市场的 visibility 分配、错误信息的 exposure—sharing—belief—action 链，以及 provenance、核验、friction、申诉和制度学习连成完整回路；健康生态不承诺消灭错误，而是让错误可见、纠正可达、分配权可问责
 
 ## 复习队列（轻量：记住"框架和洞见"，不必背细节）
+
+- **H17-4 数字媒介、平台与生成式语言技术**：能沿 source → indexing → ranking / generation / translation → moderation → attention / action → feedback 串起平台沟通链，区分 content / visibility / credibility / virality、expression / amplification、authorship / publication responsibility 与 provenance / truth；能说明 recommendation 为什么既测量也塑造偏好，并用跨语言 accuracy、理由通知、proportional action、appeal、research access 与 visible correction 检查平台治理 → 复习于 2026-12-11 / 12-13 / 12-17
 
 - **H17-3 翻译、跨文化沟通与不可直译性**：能沿 source form → contextual meaning → speech act / genre → target interpretation / action → repair 检查一项翻译，区分 word correspondence / functional equivalence、lexical gap / institutional mismatch 与 linguistic determinism / relativity；能说明不可直译为何常是多维关系不能零损耗压进一个短表达，并用 accuracy、modality、terminology、audience、parallel text、domain review、read-back、version control 与 correction path 检查高风险制度翻译 → 复习于 2026-12-10 / 12-12 / 12-16
 
