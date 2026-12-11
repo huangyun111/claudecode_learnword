@@ -4,6 +4,7 @@
 
 | 日期 | 主菜标题 | 阶段 | 标签 |
 |---|---|---|---|
+| 2026-12-11 | 机器人猜对你的目标，为什么仍不等于可以替你行动：阶段 Q 复盘 | Q·复盘 | shared autonomy, human intent, Bayesian belief, agency, trust calibration, appropriate reliance, mutual adaptation, human-robot interaction, hazard control, runtime assurance, override, lifecycle governance |
 | 2026-12-10 | Benchmark 95%，为什么机器人仍不能上线：Robot Foundation Model 的系统评估与部署治理 | Q4 | robot foundation model, VLA, system evaluation, frozen task contract, long-tail scenario, version admission, data provenance, human override, staged deployment, incident response, post-deployment monitoring |
 | 2026-12-09 | 模型没出故障，机器人为什么仍可能伤人：Hazard Analysis、Safety Envelope 与 Runtime Assurance | Q3 | robot safety engineering, hazard, risk, FMEA, fault tree analysis, STPA, safety envelope, runtime assurance, Simplex, shield, fallback, redundancy, assurance case |
 | 2026-12-08 | 机器人每次都成功，为什么人仍可能不敢用：HRI、互相适应与信任校准 | Q2 | human-robot interaction, mutual adaptation, trust calibration, reliance, compliance, transparency, legibility, predictability, mental model, human factors |

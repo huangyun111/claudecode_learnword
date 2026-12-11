@@ -4,6 +4,7 @@
 
 | 日期 | 主题标题 | 模块 | 标签 |
 |---|---|---|---|
+| 2026-12-11 | 一句话怎样走进世界，又怎样被世界改写：H17 语言与沟通复盘 | H17·复盘 | language, meaning, reference, pragmatics, speech act, common ground, repair, language change, standardization, translation, digital media, recommendation, provenance, multilingualism |
 | 2026-12-10 | 你看到的不是世界本身，为什么像是大家都在说它：数字媒介、平台与生成式语言技术 | H17-4 | digital media, platform, search, recommender system, content moderation, generative AI, authorship, provenance, machine translation, language diversity, visibility, public communication |
 | 2026-12-09 | 每个词都译对了，为什么整句话仍可能译错：翻译、跨文化沟通与不可直译性 | H17-3 | translation, equivalence, pragmatics, speech act, genre, audience, register, untranslatability, linguistic relativity, institutional translation, terminology, machine translation, intercultural communication |
 | 2026-12-08 | 大家都说同一种话，为什么仍会越说越不一样：语言变化、接触、书写与标准语 | H17-2 | language change, sound change, semantic change, grammaticalization, language contact, borrowing, writing, printing, standard language, dialect, lingua franca, language policy, identity |

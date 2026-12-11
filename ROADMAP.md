@@ -1,7 +1,7 @@
 # 知识路线图（ROADMAP）
 
 主线：**可控密集预测 → 可控生成 → 世界模型 → 研究证据链 → 论文论证与学术表达 → 主动感知闭环 → 空间智能 → 具身策略 → 多主体真实系统 → 人机协作与可部署自主**。
-已从 **阶段 B（可控生成 / 扩散系统化）** 起步，完成 A–P 主线及阶段复盘；当前进入阶段 Q。
+已从 **阶段 B（可控生成 / 扩散系统化）** 起步，完成 A–Q 主线及阶段复盘；下一阶段等待扩展。
 每天主菜推进一个 ☐ 条目，讲完打勾并在 `STATE.md` 记录。
 
 ---
@@ -136,7 +136,7 @@
 - ☑ **Q2 Human–Robot Interaction、互相适应与信任校准**：人怎样从反馈形成 robot capability model，机器人怎样面对 user adaptation；区分 trust、reliance、compliance、transparency、legibility 与恰当校准　（2026-12-08 ✅）
 - ☑ **Q3 Robot Safety Engineering、Hazard Analysis 与 Runtime Assurance**：从 hazard / accident / risk、FMEA / fault tree / STPA 到 safety envelope、shield、redundancy、monitor、fallback 与 assurance case　（2026-12-09 ✅）
 - ☑ **Q4 Robot Foundation Model 的系统评估与部署治理**：从 benchmark / demo 走向 frozen task contract、long-tail scenario、human override、data provenance、incident response、version admission 与 post-deployment monitoring　（2026-12-10 ✅）
-- ☐ **阶段 Q 复盘 · 从人的意图到可核验的人机共同控制**：把 intent belief、interaction、trust calibration、hazard control、runtime assurance 与 lifecycle evidence 串成可部署协作闭环
+- ☑ **阶段 Q 复盘 · 从人的意图到可核验的人机共同控制**：把 intent belief、interaction、trust calibration、hazard control、runtime assurance 与 lifecycle evidence 串成可部署协作闭环　（2026-12-11 ✅）
 
 ---
 

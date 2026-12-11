@@ -16,11 +16,13 @@
 
 ## 当前位置
 
-- 模块：**H17 · 语言、意义与沟通（进行中）**
-- 下一篇主线：**H17 阶段复盘 · 从符号到可纠错的共同理解**
+- 模块：**H17 · 语言、意义与沟通（已完成）**
+- 下一篇主线：**等待路线图扩展**
 - 节奏：每周 2–3 篇（建议和技术线错开，用零碎时间看）
 
 ## 已讲清单
+
+- 2026-12-11 · **H17 阶段复盘：从符号到可纠错的共同理解** —— 从“明天交一下”在团队、时区、翻译与平台 summary 中产生不同理解出发，把 phonetics / phonology / morphology / syntax / semantics / pragmatics 接成 signal / form → conventional meaning → context / common ground → implicature / speech act → response / repair 的微观沟通 loop，区分 meaning / reference / speaker meaning 与 locution / illocution / perlocution；再以 variation → innovation → diffusion → conventionalization 解释语言变化，把 contact、writing、selection / codification / elaboration / implementation 接到共同接口、身份与机会分配；随后把 translation 写成跨语言重建 reference / function / genre / authority 的多目标过程，区分 linguistic relativity 与 determinism；最后把 indexing / ranking / recommendation / generation / moderation 接入宏观语言—制度 loop，以 content / visibility / credibility / virality、provenance / truth 与 signal / semantics / pragmatics / institution / medium / outcome 六层检查可纠错共同理解
 
 - 2026-12-10 · **H17-4 数字媒介、平台与生成式语言技术** —— 从同一事件经 search、personalized feed 与 LLM answer 形成三个信息世界出发，把数字沟通写成 source / publication → indexing → retrieval / ranking → recommendation / translation / generation → moderation → attention / action → feedback 的循环，区分 content、visibility、credibility 与 virality；再把 search 拆为收录、检索与注意，把 recommendation 写成 exposure 先于 observed preference 的 intervention loop，说明平台既测量也塑造偏好；随后分析 moderation action、理由、申诉与跨语言 error，说明全球统一 policy 不等于平等执行，并讨论机器翻译的 data asymmetry、pivot loss、standard-language bias 与 substitution effect；最后把 LLM 的 source / uncertainty compression、分布式 authorship、provenance 不等于 truth、生成成本下降后的核验稀缺，以及 legality / proportionality / transparency / contestability / equality 接成可纠错的数字公共沟通链
 
@@ -149,6 +151,8 @@
 - 2026-10-19 · **H8 阶段复盘：可纠错的信息生态** —— 把公共领域的 access、agenda 与 frame、注意力市场的 visibility 分配、错误信息的 exposure—sharing—belief—action 链，以及 provenance、核验、friction、申诉和制度学习连成完整回路；健康生态不承诺消灭错误，而是让错误可见、纠正可达、分配权可问责
 
 ## 复习队列（轻量：记住"框架和洞见"，不必背细节）
+
+- **H17 阶段复盘：从符号到可纠错的共同理解**：能沿 signal / form → conventional meaning → context / common ground → implicature / speech act → interpretation / action → repair 串起微观沟通 loop，并沿 variation → diffusion → standardization / translation / platform mediation → visibility / status → user adaptation / policy revision 串起宏观语言—制度 loop；能区分 meaning / reference / speaker meaning、locution / illocution / perlocution、linguistic distance / social status、content / visibility / credibility / virality，并用 signal / semantics / pragmatics / institution / medium / outcome / repair 检查共同理解 → 复习于 2026-12-12 / 12-14 / 12-18
 
 - **H17-4 数字媒介、平台与生成式语言技术**：能沿 source → indexing → ranking / generation / translation → moderation → attention / action → feedback 串起平台沟通链，区分 content / visibility / credibility / virality、expression / amplification、authorship / publication responsibility 与 provenance / truth；能说明 recommendation 为什么既测量也塑造偏好，并用跨语言 accuracy、理由通知、proportional action、appeal、research access 与 visible correction 检查平台治理 → 复习于 2026-12-11 / 12-13 / 12-17
 

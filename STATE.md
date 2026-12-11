@@ -13,11 +13,13 @@
 
 ## 当前位置
 
-- 阶段：**Q · Human–Robot Interaction、Shared Autonomy 与可部署安全（进行中）**
-- 下一篇主菜：**阶段 Q 复盘 · 从人的意图到可核验的人机共同控制**
+- 阶段：**Q · Human–Robot Interaction、Shared Autonomy 与可部署安全（已完成）**
+- 下一篇主菜：**等待路线图扩展**
 - 前沿速览节奏：建议每周二 / 周五各一次（最近：2026-12-09，ISO 10218-1:2025 与 NASA Runtime Assurance 的设计—监测—回退证据链）
 
 ## 已讲清单
+
+- 2026-12-11 · **阶段 Q 复盘：从人的意图到可核验的人机共同控制** —— 从“早期 goal belief 偏差怎样经 assistance、human correction、runtime monitor 与 override 扩大成系统风险”的场景出发，先用 task / observation / action / goal / human / ODD / safety / version 冻结合同，再由 human-behavior likelihood 完整推出 Bayesian intent update，区分 command / evidence、posterior sharpness / correctness / unknown goal，并用整份 belief 上的 task / conflict / effort / agency expected cost 约束 predict-then-blend 的过早承诺；随后由 expected loss 推出 context-specific reliance threshold，把 trust calibration、mutual adaptation 与 human cost 接到 FMEA / FTA / STPA、recoverable set、runtime assurance 和有时间预算的 override；最后以 fast control loop 与 slow lifecycle loop、条件成功链、task / agency / human / safety / lifecycle 六张成绩单和 earliest-broken-contract taxonomy 串成可部署人机共同控制闭环
 
 - 2026-12-10 · **Q4 Robot Foundation Model 的系统评估与部署治理** —— 从“benchmark 95% 为何仍不能上线”出发，区分 model、policy、robot system 与 deployment，把准入对象写成 task / observation / action / ODD / human / safety / version 的冻结合同；再用 hazard、coverage hole、incident 与现场变化生成 long-tail scenario matrix，以条件概率链说明模块分数不能按独立假设冒充系统成功，并从 binomial score inequality 完整推出 Wilson interval；随后用 critical subgroup LCB、incumbent regression、override tail latency、harm 与 executed violation 建 version admission hard gate，把 unassisted / recovered / assisted success 及 unsafe proposal / intervention / violation / harm 分账；最后以 data provenance、shadow / canary / bounded rollout、field monitoring、incident response、rollback 与独立 re-admission 约束“模型更强所以应该上线”的主张
 
@@ -145,6 +147,8 @@
 - 2026-10-19 · **阶段 H 复盘：从主张到可核验决定** —— 把 claim 的 $P,T,K,O,\Pi,S$ 契约、constraint–mechanism–prediction 设计链、paired effect / uncertainty / harm decision rule、Results evidence routing、argument graph 与 rebuttal 修复串成一条可审计的论文论证闭环
 
 ## 复习队列（间隔复习：1天 / 3天 / 7天 后各回顾一次要点）
+
+- **阶段 Q 复盘：从人的意图到可核验的人机共同控制**：能画出 human goal / input → intent belief → reversible assistance → interaction / mutual adaptation → runtime assurance → execution / recovery → lifecycle evidence 的快慢双回路；能推出 Bayesian goal update 与 context-specific reliance threshold，区分 command / evidence、confidence / correctness、trust / reliance、proposal / execution；能用 goal-set / observation / inference / interaction / adaptation / proposal / monitor / fallback / override / governance 最早断点定位失败，并用 task / agency / human cost / unsafe proposal / intervention / violation / harm / re-admission 分账检查共同控制主张 → 复习于 2026-12-12 / 12-14 / 12-18
 
 - **Q4 Robot Foundation Model 的系统评估与部署治理**：能区分 model / policy / robot system / deployment，写出 task / observation / action / ODD / human / safety / version 冻结合同；能用 hazard、coverage、incident 与 change log 生成 scenario matrix，从 score inequality 推出 Wilson LCB，并用 critical subgroup、incumbent regression、override p95、harm / executed violation 建 admission gate；能说明 data provenance、shadow / canary、field monitoring、rollback 与独立 re-admission 怎样形成 lifecycle governance → 复习于 2026-12-11 / 12-13 / 12-17
 
